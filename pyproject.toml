@@ -1,18 +1,18 @@
 [project]
 name = "fastvpn"
-version = "1.0.0"
-description = "Browse, fetch, and connect OpenVPN profiles from the terminal."
+version = "2.0.0"
+description = "A safe, friendly command line for FastVPN and OpenVPN profiles on Linux."
 readme = "README.md"
 license = "GPL-3.0-or-later"
 requires-python = ">=3.12"
 authors = [
     { name = "Dolan H.", email = "0xdolan@gmail.com" }
 ]
-keywords = ["openvpn", "vpn", "cli"]
+keywords = ["fastvpn", "openvpn", "vpn", "cli"]
 classifiers = [
     "Environment :: Console",
-    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
-    "Operating System :: POSIX",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: POSIX :: Linux",
     "Programming Language :: Python :: 3",
     "Topic :: System :: Networking",
 ]
@@ -35,3 +35,4 @@ build-backend = "uv_build"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src"]

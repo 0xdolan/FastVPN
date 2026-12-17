@@ -17,6 +17,10 @@ class Server:
     virtual: bool
     source: str
 
+    @property
+    def location(self) -> str:
+        return ", ".join(part for part in (self.city, self.country) if part) or "Unknown location"
+
     def to_dict(self) -> dict[str, object]:
         return {
             "protocol": self.protocol,
@@ -32,13 +36,31 @@ class Server:
 
 @dataclass(frozen=True)
 class AppPaths:
-    primary_root: Path
+    root: Path
+    """Project checkout, ``--root``, or the user data directory."""
     scan_roots: tuple[tuple[Path, str], ...]
     config_dir: Path
-    credentials_dir: Path
     cache_dir: Path
-    project_credentials: Path
+    state_dir: Path
+    runtime_dir: Path
 
     @property
-    def settings_file(self) -> Path:
-        return self.config_dir / "config.toml"
+    def profiles_dir(self) -> Path:
+        """Where ``fetch`` and ``import`` write."""
+        return self.root / "profiles"
+
+    @property
+    def project_env(self) -> Path:
+        return self.root / ".env"
+
+    @property
+    def user_env(self) -> Path:
+        return self.config_dir / ".env"
+
+    @property
+    def log_dir(self) -> Path:
+        return self.state_dir / "logs"
+
+    @property
+    def last_file(self) -> Path:
+        return self.state_dir / "last.json"
