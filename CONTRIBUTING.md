@@ -39,7 +39,7 @@ For maintainers. Using 2.1.0 as the example:
    uv version --bump minor      # or major, or patch
    ```
 
-2. In `CHANGELOG.md`, add `## [2.1.0] - YYYY-MM-DD` below `## [Unreleased]`, so the unreleased notes fall under it. Update the links at the end of the file.
+2. In `CHANGELOG.md`, add `## [2.1.0] - YYYY-MM-DD` below `## [Unreleased]`, so the unreleased notes fall under it. Update the links at the end of the file. In `README.md`, update the version in the `uv tool install` command.
 
 3. Check it, then merge the branch into `main` through a pull request:
 
@@ -68,3 +68,5 @@ To check that a downloaded file was built by this repository:
 ```bash
 gh attestation verify fastvpn-2.1.0-py3-none-any.whl --repo 0xdolan/FastVPN
 ```
+
+This needs GitHub CLI 2.49 or newer.
