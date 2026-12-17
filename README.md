@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-dark.svg">
-    <img src="docs/assets/logo-light.svg" alt="FastVPN" width="320">
-  </picture>
+  <img src="docs/assets/logo.svg" alt="FastVPN" width="340">
 </p>
 
 <p align="center">A safe, friendly command line for FastVPN and OpenVPN profiles on Linux.</p>
@@ -56,6 +53,17 @@ To update, read the [changelog](CHANGELOG.md), then:
 ```bash
 cd ~/FastVPN && git pull && uv sync
 ```
+
+### Without a copy of the code
+
+Install the package from the [latest release](https://github.com/0xdolan/FastVPN/releases/latest). This puts `fastvpn` on your PATH:
+
+```bash
+uv tool install https://github.com/0xdolan/FastVPN/releases/download/v2.0.0/fastvpn-2.0.0-py3-none-any.whl
+fastvpn setup
+```
+
+Your `.env` and profiles then go in the folders that `fastvpn paths` shows.
 
 ## Set up
 
@@ -274,8 +282,6 @@ Outside a checkout, profiles go in `~/.local/share/fastvpn` and credentials in `
 uv sync
 uv run pytest
 ```
-
-The tests use temporary folders and a stand-in for OpenVPN. They need no root, network, or account. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to contribute and how releases are made.
 
 ## License
 
