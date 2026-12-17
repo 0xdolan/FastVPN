@@ -11,7 +11,7 @@ import pytest
 from fastvpn.cli import main
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = [ROOT / "README.md", *sorted((ROOT / "docs").glob("*.md"))]
+PAGES = [*sorted(ROOT.glob("*.md")), *sorted((ROOT / "docs").glob("*.md"))]
 
 
 def documented_commands() -> list[str]:
@@ -39,6 +39,17 @@ def test_links_in_the_docs_exist() -> None:
         for link in re.findall(r"\]\(([^)#:]+)(?:#[^)]*)?\)|(?:src|srcset)=\"([^\"]+)\"", page.read_text()):
             target = page.parent / (link[0] or link[1])
             assert target.exists(), f"{page.name}: {target}"
+
+
+def test_screenshots_show_no_addresses_or_accounts() -> None:
+    pictures = sorted((ROOT / "docs" / "assets" / "screenshots").glob("*.svg"))
+    assert pictures
+    for picture in pictures:
+        text = picture.read_text(encoding="utf-8")
+        assert not re.search(r"\b\d{1,3}(?:\.\d{1,3}){3}\b", text), f"{picture.name} shows an IP address"
+        assert set(re.findall(r"/home/(\w+)", text)) <= {"alex"}, picture.name
+        assert not re.search(r"[\w*]@[\w-]+\.\w", text), f"{picture.name} shows an account"
+        assert not re.search(r"url\([\"']?http|href=", text), f"{picture.name} loads something from the internet"
 
 
 def test_old_secrets_files_stay_out_of_git() -> None:

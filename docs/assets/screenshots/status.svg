@@ -1,0 +1,91 @@
+<svg class="rich-terminal" viewBox="0 0 799 342.79999999999995" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    .fastvpn-status-matrix {
+        font-family: ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .fastvpn-status-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .fastvpn-status-r1 { fill: #3fb950;font-weight: bold }
+.fastvpn-status-r2 { fill: #e6edf3 }
+.fastvpn-status-r3 { fill: #3fb950 }
+.fastvpn-status-r4 { fill: #ff864a;font-weight: bold }
+.fastvpn-status-r5 { fill: #8f959b }
+.fastvpn-status-r6 { fill: #2b7539;font-weight: bold }
+.fastvpn-status-r7 { fill: #56d4dd;font-weight: bold }
+    </style>
+
+    <defs>
+    <clipPath id="fastvpn-status-clip-terminal">
+      <rect x="0" y="0" width="779.8" height="291.79999999999995" />
+    </clipPath>
+    <clipPath id="fastvpn-status-line-0">
+    <rect x="0" y="1.5" width="780.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-status-line-1">
+    <rect x="0" y="25.9" width="780.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-status-line-2">
+    <rect x="0" y="50.3" width="780.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-status-line-3">
+    <rect x="0" y="74.7" width="780.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-status-line-4">
+    <rect x="0" y="99.1" width="780.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-status-line-5">
+    <rect x="0" y="123.5" width="780.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-status-line-6">
+    <rect x="0" y="147.9" width="780.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-status-line-7">
+    <rect x="0" y="172.3" width="780.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-status-line-8">
+    <rect x="0" y="196.7" width="780.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-status-line-9">
+    <rect x="0" y="221.1" width="780.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-status-line-10">
+    <rect x="0" y="245.5" width="780.8" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0d1117" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="797" height="340.8" rx="8"/><text class="fastvpn-status-title" fill="#e6edf3" text-anchor="middle" x="398" y="27">FastVPN</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+
+    <g transform="translate(9, 41)" clip-path="url(#fastvpn-status-clip-terminal)">
+
+    <g class="fastvpn-status-matrix">
+    <text class="fastvpn-status-r1" x="0" y="20" textLength="12.2" clip-path="url(#fastvpn-status-line-0)">$</text><text class="fastvpn-status-r2" x="12.2" y="20" textLength="183" clip-path="url(#fastvpn-status-line-0)">&#160;fastvpn&#160;status</text><text class="fastvpn-status-r2" x="780.8" y="20" textLength="12.2" clip-path="url(#fastvpn-status-line-0)">
+</text><text class="fastvpn-status-r3" x="0" y="44.4" textLength="24.4" clip-path="url(#fastvpn-status-line-1)">╭─</text><text class="fastvpn-status-r3" x="24.4" y="44.4" textLength="231.8" clip-path="url(#fastvpn-status-line-1)">───────────────────</text><text class="fastvpn-status-r4" x="256.2" y="44.4" textLength="109.8" clip-path="url(#fastvpn-status-line-1)">&#160;FastVPN&#160;</text><text class="fastvpn-status-r3" x="366" y="44.4" textLength="231.8" clip-path="url(#fastvpn-status-line-1)">───────────────────</text><text class="fastvpn-status-r3" x="597.8" y="44.4" textLength="24.4" clip-path="url(#fastvpn-status-line-1)">─╮</text><text class="fastvpn-status-r2" x="780.8" y="44.4" textLength="12.2" clip-path="url(#fastvpn-status-line-1)">
+</text><text class="fastvpn-status-r3" x="0" y="68.8" textLength="12.2" clip-path="url(#fastvpn-status-line-2)">│</text><text class="fastvpn-status-r5" x="24.4" y="68.8" textLength="158.6" clip-path="url(#fastvpn-status-line-2)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;Status</text><text class="fastvpn-status-r1" x="207.4" y="68.8" textLength="134.2" clip-path="url(#fastvpn-status-line-2)">●&#160;Connected</text><text class="fastvpn-status-r6" x="341.6" y="68.8" textLength="122" clip-path="url(#fastvpn-status-line-2)">&#160;&#160;01:24:37</text><text class="fastvpn-status-r3" x="610" y="68.8" textLength="12.2" clip-path="url(#fastvpn-status-line-2)">│</text><text class="fastvpn-status-r2" x="780.8" y="68.8" textLength="12.2" clip-path="url(#fastvpn-status-line-2)">
+</text><text class="fastvpn-status-r3" x="0" y="93.2" textLength="12.2" clip-path="url(#fastvpn-status-line-3)">│</text><text class="fastvpn-status-r5" x="24.4" y="93.2" textLength="158.6" clip-path="url(#fastvpn-status-line-3)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;Server</text><text class="fastvpn-status-r2" x="207.4" y="93.2" textLength="390.4" clip-path="url(#fastvpn-status-line-3)">🇩🇪&#160;Frankfurt&#160;(FRA),&#160;Germany&#160;(DE)</text><text class="fastvpn-status-r3" x="610" y="93.2" textLength="12.2" clip-path="url(#fastvpn-status-line-3)">│</text><text class="fastvpn-status-r2" x="780.8" y="93.2" textLength="12.2" clip-path="url(#fastvpn-status-line-3)">
+</text><text class="fastvpn-status-r3" x="0" y="117.6" textLength="12.2" clip-path="url(#fastvpn-status-line-4)">│</text><text class="fastvpn-status-r5" x="24.4" y="117.6" textLength="158.6" clip-path="url(#fastvpn-status-line-4)">&#160;&#160;&#160;&#160;&#160;Protocol</text><text class="fastvpn-status-r7" x="207.4" y="117.6" textLength="390.4" clip-path="url(#fastvpn-status-line-4)">TCP&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-status-r3" x="610" y="117.6" textLength="12.2" clip-path="url(#fastvpn-status-line-4)">│</text><text class="fastvpn-status-r2" x="780.8" y="117.6" textLength="12.2" clip-path="url(#fastvpn-status-line-4)">
+</text><text class="fastvpn-status-r3" x="0" y="142" textLength="12.2" clip-path="url(#fastvpn-status-line-5)">│</text><text class="fastvpn-status-r5" x="24.4" y="142" textLength="158.6" clip-path="url(#fastvpn-status-line-5)">VPN&#160;server&#160;IP</text><text class="fastvpn-status-r2" x="207.4" y="142" textLength="390.4" clip-path="url(#fastvpn-status-line-5)">████████████:443&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-status-r3" x="610" y="142" textLength="12.2" clip-path="url(#fastvpn-status-line-5)">│</text><text class="fastvpn-status-r2" x="780.8" y="142" textLength="12.2" clip-path="url(#fastvpn-status-line-5)">
+</text><text class="fastvpn-status-r3" x="0" y="166.4" textLength="12.2" clip-path="url(#fastvpn-status-line-6)">│</text><text class="fastvpn-status-r5" x="24.4" y="166.4" textLength="158.6" clip-path="url(#fastvpn-status-line-6)">&#160;&#160;&#160;&#160;Tunnel&#160;IP</text><text class="fastvpn-status-r2" x="207.4" y="166.4" textLength="390.4" clip-path="url(#fastvpn-status-line-6)">████████████&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-status-r3" x="610" y="166.4" textLength="12.2" clip-path="url(#fastvpn-status-line-6)">│</text><text class="fastvpn-status-r2" x="780.8" y="166.4" textLength="12.2" clip-path="url(#fastvpn-status-line-6)">
+</text><text class="fastvpn-status-r3" x="0" y="190.8" textLength="12.2" clip-path="url(#fastvpn-status-line-7)">│</text><text class="fastvpn-status-r5" x="24.4" y="190.8" textLength="158.6" clip-path="url(#fastvpn-status-line-7)">&#160;&#160;&#160;&#160;&#160;&#160;Traffic</text><text class="fastvpn-status-r2" x="207.4" y="190.8" textLength="390.4" clip-path="url(#fastvpn-status-line-7)">↓&#160;700.0&#160;MiB&#160;&#160;&#160;↑&#160;50.0&#160;MiB&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-status-r3" x="610" y="190.8" textLength="12.2" clip-path="url(#fastvpn-status-line-7)">│</text><text class="fastvpn-status-r2" x="780.8" y="190.8" textLength="12.2" clip-path="url(#fastvpn-status-line-7)">
+</text><text class="fastvpn-status-r3" x="0" y="215.2" textLength="12.2" clip-path="url(#fastvpn-status-line-8)">│</text><text class="fastvpn-status-r5" x="24.4" y="215.2" textLength="158.6" clip-path="url(#fastvpn-status-line-8)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;IPv4</text><text class="fastvpn-status-r1" x="207.4" y="215.2" textLength="390.4" clip-path="url(#fastvpn-status-line-8)">through&#160;the&#160;VPN&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-status-r3" x="610" y="215.2" textLength="12.2" clip-path="url(#fastvpn-status-line-8)">│</text><text class="fastvpn-status-r2" x="780.8" y="215.2" textLength="12.2" clip-path="url(#fastvpn-status-line-8)">
+</text><text class="fastvpn-status-r3" x="0" y="239.6" textLength="12.2" clip-path="url(#fastvpn-status-line-9)">│</text><text class="fastvpn-status-r5" x="24.4" y="239.6" textLength="158.6" clip-path="url(#fastvpn-status-line-9)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;IPv6</text><text class="fastvpn-status-r1" x="207.4" y="239.6" textLength="390.4" clip-path="url(#fastvpn-status-line-9)">blocked&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-status-r3" x="610" y="239.6" textLength="12.2" clip-path="url(#fastvpn-status-line-9)">│</text><text class="fastvpn-status-r2" x="780.8" y="239.6" textLength="12.2" clip-path="url(#fastvpn-status-line-9)">
+</text><text class="fastvpn-status-r3" x="0" y="264" textLength="12.2" clip-path="url(#fastvpn-status-line-10)">│</text><text class="fastvpn-status-r5" x="24.4" y="264" textLength="158.6" clip-path="url(#fastvpn-status-line-10)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;DNS</text><text class="fastvpn-status-r2" x="207.4" y="264" textLength="390.4" clip-path="url(#fastvpn-status-line-10)">█████████████&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-status-r3" x="610" y="264" textLength="12.2" clip-path="url(#fastvpn-status-line-10)">│</text><text class="fastvpn-status-r2" x="780.8" y="264" textLength="12.2" clip-path="url(#fastvpn-status-line-10)">
+</text><text class="fastvpn-status-r3" x="0" y="288.4" textLength="622.2" clip-path="url(#fastvpn-status-line-11)">╰─────────────────────────────────────────────────╯</text><text class="fastvpn-status-r2" x="780.8" y="288.4" textLength="12.2" clip-path="url(#fastvpn-status-line-11)">
+</text>
+    </g>
+    </g>
+</svg>

@@ -21,6 +21,11 @@ dependencies = [
     "rich-argparse>=1.6",
 ]
 
+[project.urls]
+Repository = "https://github.com/0xdolan/FastVPN"
+Changelog = "https://github.com/0xdolan/FastVPN/blob/main/CHANGELOG.md"
+Issues = "https://github.com/0xdolan/FastVPN/issues"
+
 [project.scripts]
 fastvpn = "fastvpn.cli:main"
 

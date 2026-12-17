@@ -58,4 +58,4 @@ There is no telemetry.
 
 ## Reporting a problem
 
-Please report security problems privately to the author listed in `pyproject.toml`, not in a public issue.
+See [SECURITY.md](../SECURITY.md). Please do not open a public issue.

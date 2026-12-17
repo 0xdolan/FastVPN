@@ -1,0 +1,87 @@
+<svg class="rich-terminal" viewBox="0 0 1043 318.4" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    .fastvpn-list-matrix {
+        font-family: ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .fastvpn-list-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .fastvpn-list-r1 { fill: #3fb950;font-weight: bold }
+.fastvpn-list-r2 { fill: #e6edf3 }
+.fastvpn-list-r3 { fill: #ff864a;font-weight: bold }
+.fastvpn-list-r4 { fill: #6e7681 }
+.fastvpn-list-r5 { fill: #56d4dd;font-weight: bold }
+.fastvpn-list-r6 { fill: #d2a8ff;font-weight: bold }
+.fastvpn-list-r7 { fill: #8f959b }
+    </style>
+
+    <defs>
+    <clipPath id="fastvpn-list-clip-terminal">
+      <rect x="0" y="0" width="1023.8" height="267.4" />
+    </clipPath>
+    <clipPath id="fastvpn-list-line-0">
+    <rect x="0" y="1.5" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-list-line-1">
+    <rect x="0" y="25.9" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-list-line-2">
+    <rect x="0" y="50.3" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-list-line-3">
+    <rect x="0" y="74.7" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-list-line-4">
+    <rect x="0" y="99.1" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-list-line-5">
+    <rect x="0" y="123.5" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-list-line-6">
+    <rect x="0" y="147.9" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-list-line-7">
+    <rect x="0" y="172.3" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-list-line-8">
+    <rect x="0" y="196.7" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-list-line-9">
+    <rect x="0" y="221.1" width="1024.8" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0d1117" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1041" height="316.4" rx="8"/><text class="fastvpn-list-title" fill="#e6edf3" text-anchor="middle" x="520" y="27">FastVPN</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+
+    <g transform="translate(9, 41)" clip-path="url(#fastvpn-list-clip-terminal)">
+
+    <g class="fastvpn-list-matrix">
+    <text class="fastvpn-list-r1" x="0" y="20" textLength="12.2" clip-path="url(#fastvpn-list-line-0)">$</text><text class="fastvpn-list-r2" x="12.2" y="20" textLength="256.2" clip-path="url(#fastvpn-list-line-0)">&#160;fastvpn&#160;list&#160;germany</text><text class="fastvpn-list-r2" x="1024.8" y="20" textLength="12.2" clip-path="url(#fastvpn-list-line-0)">
+</text><text class="fastvpn-list-r3" x="0" y="44.4" textLength="866.2" clip-path="url(#fastvpn-list-line-1)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Profiles&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-list-r2" x="1024.8" y="44.4" textLength="12.2" clip-path="url(#fastvpn-list-line-1)">
+</text><text class="fastvpn-list-r4" x="0" y="68.8" textLength="866.2" clip-path="url(#fastvpn-list-line-2)">╭──────────┬──────┬─────────┬───────────┬─────────────────────────────╮</text><text class="fastvpn-list-r2" x="1024.8" y="68.8" textLength="12.2" clip-path="url(#fastvpn-list-line-2)">
+</text><text class="fastvpn-list-r4" x="0" y="93.2" textLength="12.2" clip-path="url(#fastvpn-list-line-3)">│</text><text class="fastvpn-list-r3" x="24.4" y="93.2" textLength="97.6" clip-path="url(#fastvpn-list-line-3)">Protocol</text><text class="fastvpn-list-r4" x="134.2" y="93.2" textLength="12.2" clip-path="url(#fastvpn-list-line-3)">│</text><text class="fastvpn-list-r3" x="158.6" y="93.2" textLength="48.8" clip-path="url(#fastvpn-list-line-3)">Code</text><text class="fastvpn-list-r4" x="219.6" y="93.2" textLength="12.2" clip-path="url(#fastvpn-list-line-3)">│</text><text class="fastvpn-list-r3" x="244" y="93.2" textLength="85.4" clip-path="url(#fastvpn-list-line-3)">Country</text><text class="fastvpn-list-r4" x="341.6" y="93.2" textLength="12.2" clip-path="url(#fastvpn-list-line-3)">│</text><text class="fastvpn-list-r3" x="366" y="93.2" textLength="109.8" clip-path="url(#fastvpn-list-line-3)">City&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-list-r4" x="488" y="93.2" textLength="12.2" clip-path="url(#fastvpn-list-line-3)">│</text><text class="fastvpn-list-r3" x="512.4" y="93.2" textLength="329.4" clip-path="url(#fastvpn-list-line-3)">Profile&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-list-r4" x="854" y="93.2" textLength="12.2" clip-path="url(#fastvpn-list-line-3)">│</text><text class="fastvpn-list-r2" x="1024.8" y="93.2" textLength="12.2" clip-path="url(#fastvpn-list-line-3)">
+</text><text class="fastvpn-list-r4" x="0" y="117.6" textLength="866.2" clip-path="url(#fastvpn-list-line-4)">├──────────┼──────┼─────────┼───────────┼─────────────────────────────┤</text><text class="fastvpn-list-r2" x="1024.8" y="117.6" textLength="12.2" clip-path="url(#fastvpn-list-line-4)">
+</text><text class="fastvpn-list-r4" x="0" y="142" textLength="12.2" clip-path="url(#fastvpn-list-line-5)">│</text><text class="fastvpn-list-r5" x="24.4" y="142" textLength="97.6" clip-path="url(#fastvpn-list-line-5)">TCP&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-list-r4" x="134.2" y="142" textLength="12.2" clip-path="url(#fastvpn-list-line-5)">│</text><text class="fastvpn-list-r2" x="158.6" y="142" textLength="48.8" clip-path="url(#fastvpn-list-line-5)">DE&#160;&#160;</text><text class="fastvpn-list-r4" x="219.6" y="142" textLength="12.2" clip-path="url(#fastvpn-list-line-5)">│</text><text class="fastvpn-list-r2" x="244" y="142" textLength="85.4" clip-path="url(#fastvpn-list-line-5)">Germany</text><text class="fastvpn-list-r4" x="341.6" y="142" textLength="12.2" clip-path="url(#fastvpn-list-line-5)">│</text><text class="fastvpn-list-r2" x="366" y="142" textLength="109.8" clip-path="url(#fastvpn-list-line-5)">Berlin&#160;&#160;&#160;</text><text class="fastvpn-list-r4" x="488" y="142" textLength="12.2" clip-path="url(#fastvpn-list-line-5)">│</text><text class="fastvpn-list-r2" x="512.4" y="142" textLength="329.4" clip-path="url(#fastvpn-list-line-5)">NCVPN-DE-Berlin-TCP.ovpn&#160;&#160;&#160;</text><text class="fastvpn-list-r4" x="854" y="142" textLength="12.2" clip-path="url(#fastvpn-list-line-5)">│</text><text class="fastvpn-list-r2" x="1024.8" y="142" textLength="12.2" clip-path="url(#fastvpn-list-line-5)">
+</text><text class="fastvpn-list-r4" x="0" y="166.4" textLength="12.2" clip-path="url(#fastvpn-list-line-6)">│</text><text class="fastvpn-list-r6" x="24.4" y="166.4" textLength="97.6" clip-path="url(#fastvpn-list-line-6)">UDP&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-list-r4" x="134.2" y="166.4" textLength="12.2" clip-path="url(#fastvpn-list-line-6)">│</text><text class="fastvpn-list-r2" x="158.6" y="166.4" textLength="48.8" clip-path="url(#fastvpn-list-line-6)">DE&#160;&#160;</text><text class="fastvpn-list-r4" x="219.6" y="166.4" textLength="12.2" clip-path="url(#fastvpn-list-line-6)">│</text><text class="fastvpn-list-r2" x="244" y="166.4" textLength="85.4" clip-path="url(#fastvpn-list-line-6)">Germany</text><text class="fastvpn-list-r4" x="341.6" y="166.4" textLength="12.2" clip-path="url(#fastvpn-list-line-6)">│</text><text class="fastvpn-list-r2" x="366" y="166.4" textLength="109.8" clip-path="url(#fastvpn-list-line-6)">Berlin&#160;&#160;&#160;</text><text class="fastvpn-list-r4" x="488" y="166.4" textLength="12.2" clip-path="url(#fastvpn-list-line-6)">│</text><text class="fastvpn-list-r2" x="512.4" y="166.4" textLength="329.4" clip-path="url(#fastvpn-list-line-6)">NCVPN-DE-Berlin-UDP.ovpn&#160;&#160;&#160;</text><text class="fastvpn-list-r4" x="854" y="166.4" textLength="12.2" clip-path="url(#fastvpn-list-line-6)">│</text><text class="fastvpn-list-r2" x="1024.8" y="166.4" textLength="12.2" clip-path="url(#fastvpn-list-line-6)">
+</text><text class="fastvpn-list-r4" x="0" y="190.8" textLength="12.2" clip-path="url(#fastvpn-list-line-7)">│</text><text class="fastvpn-list-r5" x="24.4" y="190.8" textLength="97.6" clip-path="url(#fastvpn-list-line-7)">TCP&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-list-r4" x="134.2" y="190.8" textLength="12.2" clip-path="url(#fastvpn-list-line-7)">│</text><text class="fastvpn-list-r2" x="158.6" y="190.8" textLength="48.8" clip-path="url(#fastvpn-list-line-7)">DE&#160;&#160;</text><text class="fastvpn-list-r4" x="219.6" y="190.8" textLength="12.2" clip-path="url(#fastvpn-list-line-7)">│</text><text class="fastvpn-list-r2" x="244" y="190.8" textLength="85.4" clip-path="url(#fastvpn-list-line-7)">Germany</text><text class="fastvpn-list-r4" x="341.6" y="190.8" textLength="12.2" clip-path="url(#fastvpn-list-line-7)">│</text><text class="fastvpn-list-r2" x="366" y="190.8" textLength="109.8" clip-path="url(#fastvpn-list-line-7)">Frankfurt</text><text class="fastvpn-list-r4" x="488" y="190.8" textLength="12.2" clip-path="url(#fastvpn-list-line-7)">│</text><text class="fastvpn-list-r2" x="512.4" y="190.8" textLength="329.4" clip-path="url(#fastvpn-list-line-7)">NCVPN-DE-Frankfurt-TCP.ovpn</text><text class="fastvpn-list-r4" x="854" y="190.8" textLength="12.2" clip-path="url(#fastvpn-list-line-7)">│</text><text class="fastvpn-list-r2" x="1024.8" y="190.8" textLength="12.2" clip-path="url(#fastvpn-list-line-7)">
+</text><text class="fastvpn-list-r4" x="0" y="215.2" textLength="12.2" clip-path="url(#fastvpn-list-line-8)">│</text><text class="fastvpn-list-r6" x="24.4" y="215.2" textLength="97.6" clip-path="url(#fastvpn-list-line-8)">UDP&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-list-r4" x="134.2" y="215.2" textLength="12.2" clip-path="url(#fastvpn-list-line-8)">│</text><text class="fastvpn-list-r2" x="158.6" y="215.2" textLength="48.8" clip-path="url(#fastvpn-list-line-8)">DE&#160;&#160;</text><text class="fastvpn-list-r4" x="219.6" y="215.2" textLength="12.2" clip-path="url(#fastvpn-list-line-8)">│</text><text class="fastvpn-list-r2" x="244" y="215.2" textLength="85.4" clip-path="url(#fastvpn-list-line-8)">Germany</text><text class="fastvpn-list-r4" x="341.6" y="215.2" textLength="12.2" clip-path="url(#fastvpn-list-line-8)">│</text><text class="fastvpn-list-r2" x="366" y="215.2" textLength="109.8" clip-path="url(#fastvpn-list-line-8)">Frankfurt</text><text class="fastvpn-list-r4" x="488" y="215.2" textLength="12.2" clip-path="url(#fastvpn-list-line-8)">│</text><text class="fastvpn-list-r2" x="512.4" y="215.2" textLength="329.4" clip-path="url(#fastvpn-list-line-8)">NCVPN-DE-Frankfurt-UDP.ovpn</text><text class="fastvpn-list-r4" x="854" y="215.2" textLength="12.2" clip-path="url(#fastvpn-list-line-8)">│</text><text class="fastvpn-list-r2" x="1024.8" y="215.2" textLength="12.2" clip-path="url(#fastvpn-list-line-8)">
+</text><text class="fastvpn-list-r4" x="0" y="239.6" textLength="866.2" clip-path="url(#fastvpn-list-line-9)">╰──────────┴──────┴─────────┴───────────┴─────────────────────────────╯</text><text class="fastvpn-list-r2" x="1024.8" y="239.6" textLength="12.2" clip-path="url(#fastvpn-list-line-9)">
+</text><text class="fastvpn-list-r7" x="0" y="264" textLength="866.2" clip-path="url(#fastvpn-list-line-10)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;4&#160;shown&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-list-r2" x="1024.8" y="264" textLength="12.2" clip-path="url(#fastvpn-list-line-10)">
+</text>
+    </g>
+    </g>
+</svg>

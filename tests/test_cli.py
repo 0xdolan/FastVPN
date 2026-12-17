@@ -8,7 +8,7 @@ from pathlib import Path
 import pytest
 
 from conftest import PASSWORD, USERNAME, profile_text
-from fastvpn.cli import main, selection
+from fastvpn.cli import connection, main, selection
 from fastvpn.cli.parser import ALIASES, GROUPS, build_parser
 from fastvpn.envfile import read_env_file
 
@@ -20,6 +20,12 @@ def run(capsys: Capture, *words: str) -> tuple[int, str, str]:
     code = main(list(words))
     captured = capsys.readouterr()
     return code, captured.out, captured.err
+
+
+@pytest.fixture(autouse=True)
+def openvpn_installed(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Dry runs need an OpenVPN that belongs to root, but never start it."""
+    monkeypatch.setattr(connection, "find_openvpn", lambda _explicit: Path("/usr/bin/true"))
 
 
 def test_every_command_has_help(capsys: Capture) -> None:

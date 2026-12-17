@@ -2,6 +2,8 @@
 
 Every command and option, with examples. The same text is in the program: `fastvpn help`, `fastvpn help connect`, `fastvpn help options`.
 
+<img src="assets/screenshots/overview.svg" alt="fastvpn help: every command, grouped" width="700">
+
 [Options for every command](#options-for-every-command) · [Naming a server](#naming-a-server)
 
 **Connection:** [connect](#connect) · [disconnect](#disconnect) · [reconnect](#reconnect) · [status](#status) · [ip](#ip)
@@ -131,6 +133,8 @@ fastvpn ip --format json
 ```
 
 ## list
+
+<img src="assets/screenshots/list.svg" alt="fastvpn list germany: a table of four profiles" width="640">
 
 Short names: `ls`, `search`. Exit code 1 means no match.
 

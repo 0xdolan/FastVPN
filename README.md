@@ -13,6 +13,10 @@ fastvpn connect de --fastest   # the quickest server in Germany
 fastvpn disconnect
 ```
 
+<p align="center">
+  <img src="docs/assets/screenshots/status.svg" alt="fastvpn status: connected to Frankfurt, Germany, with IPv4 through the VPN and IPv6 blocked" width="560">
+</p>
+
 This is an unofficial tool. FastVPN and its logo belong to their owner, who does not provide or endorse this project.
 
 - **Credentials stay in `.env`.** They go to OpenVPN over a private socket, never on a command line or in a log.
@@ -21,7 +25,9 @@ This is an unofficial tool. FastVPN and its logo belong to their owner, who does
 - **Useful logs.** One format for people, one JSON format for tools, both with secrets removed.
 - **Works in scripts.** JSON, CSV, and plain output, with stable exit codes.
 
-More detail: [all commands](docs/commands.md) · [security](docs/security.md) · [troubleshooting](docs/troubleshooting.md)
+More detail: [all commands](docs/commands.md) · [security](docs/security.md) · [troubleshooting](docs/troubleshooting.md) · [changelog](CHANGELOG.md)
+
+The screenshots show example data, not a real account or connection. IP addresses and usernames are covered.
 
 ## Install
 
@@ -45,7 +51,11 @@ export PATH="$HOME/FastVPN/.venv/bin:$PATH"
 alias fastvpn='FASTVPN_ROOT=$HOME/FastVPN $HOME/FastVPN/.venv/bin/fastvpn'
 ```
 
-After updating the code with `git pull`, run `uv sync` again.
+To update, read the [changelog](CHANGELOG.md), then:
+
+```bash
+cd ~/FastVPN && git pull && uv sync
+```
 
 ## Set up
 
@@ -107,11 +117,11 @@ fastvpn reconnect         # the last server again
 fastvpn disconnect        # no sudo needed
 ```
 
-The server is shown with its flag, FastVPN's short name for the city, and the country code:
+The server is shown with its flag, FastVPN's short name for the city, and the country code, such as `🇩🇪 Frankfurt (FRA), Germany (DE)`.
 
-```text
-│ Server  🇲🇽 Queretaro (QRO), Mexico (MX) │
-```
+To compare servers before you connect, use `fastvpn ping`:
+
+<img src="docs/assets/screenshots/ping.svg" alt="fastvpn ping: a table of locations, quickest first" width="620">
 
 Shortcuts: `fastvpn -t` (random TCP), `fastvpn -u` (random UDP), `fastvpn -f NAME` (one profile). Add `-b` to any of them.
 
@@ -184,6 +194,8 @@ fastvpn connect de --env-file ~/FastVPN/work.env
 
 ## Logs and help with problems
 
+<img src="docs/assets/screenshots/doctor.svg" alt="fastvpn doctor: a table of checks, all passed" width="700">
+
 ```bash
 fastvpn doctor --online            # also tests DNS, the download site, and a server
 fastvpn logs                       # the last 50 lines
@@ -191,6 +203,8 @@ fastvpn logs -f                    # follow
 fastvpn logs --session last        # only the last connection
 fastvpn report -o report.txt       # redacted, for a bug report
 ```
+
+<img src="docs/assets/screenshots/logs.svg" alt="fastvpn logs: a connection step by step, with addresses and the username covered">
 
 Logs are in `~/.local/state/fastvpn/logs/`, readable only by you. Common problems and their fixes are in [docs/troubleshooting.md](docs/troubleshooting.md).
 
@@ -220,6 +234,7 @@ FastVPN/
 ├── .env.example         the template
 ├── profiles/            tcp/, udp/, imported/ (ignored by Git)
 ├── docs/                commands, security, troubleshooting
+│   └── assets/          logo and screenshots
 ├── src/fastvpn/
 │   ├── cli/             commands, help, and output
 │   ├── vpn/             OpenVPN process, management socket, sessions
@@ -228,7 +243,9 @@ FastVPN/
 │   ├── credentials.py   where credentials come from
 │   ├── fetch.py         downloads and imports
 │   └── logs.py          redacted logs
-└── tests/
+├── scripts/             release notes and screenshots
+├── tests/
+└── .github/             tests and releases on GitHub
 ```
 
 Outside a checkout, profiles go in `~/.local/share/fastvpn` and credentials in `~/.config/fastvpn/.env`. `fastvpn paths` shows what is in use.
@@ -258,7 +275,7 @@ uv sync
 uv run pytest
 ```
 
-The tests use temporary folders and a stand-in for OpenVPN. They need no root, network, or account.
+The tests use temporary folders and a stand-in for OpenVPN. They need no root, network, or account. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to contribute and how releases are made.
 
 ## License
 
