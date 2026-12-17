@@ -17,6 +17,15 @@ Before you open a pull request:
 - If you changed what a command prints, redraw the pictures with `uv run scripts/screenshots.py`. It uses made-up data. Never add a screenshot of a real connection.
 - Never include `.env`, `.ovpn` files, or logs. For a bug report, use `fastvpn report`.
 
+## Branches
+
+| Branch | Holds | Changes arrive |
+| --- | --- | --- |
+| `develop` | Work for the next release | By pull request. Maintainers can also push directly |
+| `main` | Released code | Only by pull request, once the tests pass |
+
+Start your branch from `develop`, and open your pull request into `develop`. GitHub suggests `main`, so change the base branch.
+
 ## Versions
 
 FastVPN uses [Semantic Versioning](https://semver.org):
@@ -33,7 +42,7 @@ The version is set only in `pyproject.toml`. Tags are the version with a `v` in 
 
 For maintainers. Using 2.1.0 as the example:
 
-1. On a branch, set the version. This also updates `uv.lock`:
+1. On `develop`, set the version. This also updates `uv.lock`:
 
    ```bash
    uv version --bump minor      # or major, or patch
@@ -41,7 +50,7 @@ For maintainers. Using 2.1.0 as the example:
 
 2. In `CHANGELOG.md`, add `## [2.1.0] - YYYY-MM-DD` below `## [Unreleased]`, so the unreleased notes fall under it. Update the links at the end of the file. In `README.md`, update the version in the `uv tool install` command.
 
-3. Check it, then merge the branch into `main` through a pull request:
+3. Check it, then open a pull request from `develop` into `main`. Merge it with a merge commit, not a squash, so the branches stay in step:
 
    ```bash
    uv run pytest
