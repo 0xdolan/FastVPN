@@ -22,6 +22,8 @@ from typing import Any
 from unittest.mock import patch
 
 from rich.console import Console
+from rich.segment import Segment
+from rich.style import Style
 from rich.terminal_theme import TerminalTheme
 from rich.text import Text
 
@@ -46,6 +48,7 @@ DARK = TerminalTheme(
     [(110, 118, 129), (255, 161, 152), (86, 211, 100), (227, 179, 65), (121, 192, 255), (210, 168, 255), (86, 212, 221), (240, 246, 252)],
 )
 SENSITIVE = re.compile(r"\b\d{1,3}(?:\.\d{1,3}){3}\b|[\w.*+-]+@[\w.-]+\w")
+COVER = Style(color="#484f58")
 USERNAME, PASSWORD = "alex@example.com", "example-password"
 LOG: list[tuple[str, str, str, dict[str, Any]]] = [
     ("debug", "openvpn", f"MANAGEMENT: CMD 'username \"Auth\" \"{USERNAME}\"'", {}),
@@ -118,10 +121,26 @@ def demo_session() -> SessionInfo:
 
 def cover(screen: Console) -> None:
     """Replace every address with blocks. The text itself is gone, so it cannot be recovered."""
+    covered: list[Segment] = []
     with screen._record_buffer_lock:
-        screen._record_buffer[:] = [
-            segment._replace(text=SENSITIVE.sub(lambda found: "█" * len(found[0]), segment.text)) for segment in screen._record_buffer
-        ]
+        for segment in screen._record_buffer:
+            end = 0
+            for found in SENSITIVE.finditer(segment.text):
+                covered += [segment._replace(text=segment.text[end:found.start()]), Segment("█" * len(found[0]), COVER)]
+                end = found.end()
+            covered.append(segment._replace(text=segment.text[end:]))
+        screen._record_buffer[:] = [segment for segment in covered if segment.text]
+
+
+def draw_flag(svg: str) -> str:
+    """Draw the German flag as shapes, because some systems have no flag emoji."""
+    def shapes(found: re.Match[str]) -> str:
+        x, y = float(found[2]), float(found[3]) - 14.5
+        bands = "".join(f'<rect x="{x:g}" y="{y + 5.5 * row:g}" width="24" height="5.5" fill="{color}"/>'
+                        for row, color in enumerate(("#000", "#d00", "#ffce00")))
+        return f"{bands}{found[1]}&#160;&#160;"
+
+    return re.sub(r'(<text [^>]*?x="([\d.]+)" y="([\d.]+)"[^>]*>)🇩🇪', shapes, svg)
 
 
 def capture(root: Path, name: str, words: list[str], width: int) -> None:
@@ -145,6 +164,7 @@ def capture(root: Path, name: str, words: list[str], width: int) -> None:
         patch.object(connection, "_snapshot", lambda _ctx: (session, True, routing if session else None)),
         patch.object(doctor, "run_checks", checks),
         patch.object(doctor, "current_session", lambda _paths: (None, False)),
+        patch.object(doctor, "openvpn_processes", lambda: []),
         patch.object(selection, "measure", demo_measure),
         patch.object(profiles, "measure", demo_measure),
     ):
@@ -155,6 +175,9 @@ def capture(root: Path, name: str, words: list[str], width: int) -> None:
     svg = screen.export_svg(title="FastVPN", theme=DARK, unique_id=f"fastvpn-{name}")
     svg = re.sub(r"\s*@font-face \{.*?\n    \}", "", svg, flags=re.DOTALL)  # No requests to a font server.
     svg = svg.replace("Fira Code, monospace", "ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace")
+    svg = draw_flag(svg)
+    if re.search("[🇦-🇿]", svg):
+        raise SystemExit(f"{name}: the picture holds a flag that draw_flag cannot draw.")
     private = [str(root), str(Path.home()), os.environ.get("USER") or "\0"]
     if found := [word for word in private if word in svg]:
         raise SystemExit(f"{name}: the picture holds {len(found)} private value(s). Nothing was written for it.")
@@ -167,7 +190,7 @@ def main() -> None:
     with tempfile.TemporaryDirectory(prefix="fastvpn-demo-") as folder:
         root = Path(folder).resolve()
         prepare(root)
-        for name in [name for name in os.environ if name.startswith("FASTVPN_") or name == "NO_COLOR"]:
+        for name in [name for name in os.environ if name.startswith("FASTVPN_") or name in ("NO_COLOR", "VTE_VERSION")]:
             del os.environ[name]
         os.environ["TZ"] = "UTC"  # The local time zone would hint at where the author is.
         time.tzset()

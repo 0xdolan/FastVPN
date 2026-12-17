@@ -36,7 +36,9 @@ uv tool install git+https://github.com/0xdolan/FastVPN
 fastvpn setup
 ```
 
-That puts `fastvpn` on your PATH, so it works from any folder. If your shell can't find it, run `uv tool update-shell` and open a new terminal.
+`fastvpn setup` asks for your VPN username and password, downloads the server list, and checks that everything works. After that, go to [Connect](#connect).
+
+The install puts `fastvpn` on your PATH, so it works from any folder. If your shell can't find it, run `uv tool update-shell` and open a new terminal.
 
 | To | Run |
 | --- | --- |
@@ -59,9 +61,9 @@ To update, run `git -C ~/FastVPN pull`, then `uv tool install --reinstall --edit
 
 If you added a `fastvpn` alias or PATH line to `~/.zshrc` or `~/.bashrc` for an earlier version, delete it.
 
-## Set up
+## Set up by hand
 
-`fastvpn setup` does all of this for you. To do it by hand:
+Skip this if you ran `fastvpn setup`, which does the same three steps.
 
 **1. Credentials.** Use the VPN username and password from your FastVPN account.
 
@@ -120,6 +122,8 @@ fastvpn disconnect        # no sudo needed
 ```
 
 The server is shown with its flag, FastVPN's short name for the city, and the country code, such as `🇩🇪 Frankfurt (FRA), Germany (DE)`.
+
+GNOME Terminal, Ptyxis, Terminator, and Tilix cannot draw flag emoji. For them, `fastvpn setup` installs a small flag font in `~/.local/share/fonts`. If you have already set up, run `fastvpn doctor --fix`. Then close every window of the terminal and open it again.
 
 To compare servers before you connect, use `fastvpn ping`:
 
@@ -244,8 +248,10 @@ FastVPN/
 │   ├── envfile.py       .env reader and writer
 │   ├── credentials.py   where credentials come from
 │   ├── fetch.py         downloads and imports
-│   └── logs.py          redacted logs
-├── scripts/             release notes and screenshots
+│   ├── flags.py         country flags
+│   ├── logs.py          redacted logs
+│   └── assets/          the flag font and its license
+├── scripts/             release notes, screenshots, and the flag font
 ├── tests/
 └── .github/             tests and releases on GitHub
 ```
@@ -279,4 +285,4 @@ uv run pytest
 
 ## License
 
-[GPL-3.0-or-later](LICENSE)
+[GPL-3.0-or-later](LICENSE). The flag font is made from Google's Noto Color Emoji and keeps its own license, the [SIL Open Font License 1.1](src/fastvpn/assets/FastVPNFlags-LICENSE.txt).

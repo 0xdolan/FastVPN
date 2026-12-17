@@ -238,7 +238,7 @@ Short name: `check`. Checks OpenVPN, DNS setup, root access, credentials, file p
 ```bash
 fastvpn doctor
 fastvpn doctor --online      # also DNS, the download site, and one VPN server
-fastvpn doctor --fix         # repair file permissions
+fastvpn doctor --fix         # repair file permissions, and install the flag font if needed
 ```
 
 ## logs

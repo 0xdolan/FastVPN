@@ -10,7 +10,7 @@ from conftest import profile_text
 from fastvpn import fetch
 from fastvpn.catalog import ServerFilter, describe_server, load_servers, parse_filename, select_servers
 from fastvpn.cli.selection import match_target, place
-from fastvpn.countries import flag
+from fastvpn.flags import flag
 from fastvpn.errors import FastVPNError
 from fastvpn.paths import resolve_paths
 

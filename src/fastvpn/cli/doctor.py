@@ -24,6 +24,7 @@ from fastvpn.credentials import env_path, load_env, resolve_credentials, setting
 from fastvpn.envfile import lock_env_file
 from fastvpn.errors import EXIT_ERROR, EXIT_OK, FastVPNError
 from fastvpn.fetch import SOURCES
+from fastvpn.flags import font_installed, install_font, needs_font
 from fastvpn.logs import log
 from fastvpn.network import check_routing, ipv6_enabled, measure
 from fastvpn.paths import private_directory
@@ -67,12 +68,18 @@ def _repair(ctx: Context) -> None:
         ctx.note(f"Locked {path} (0600)", "ok")
     for directory in (ctx.paths.state_dir, ctx.paths.log_dir, ctx.paths.runtime_dir):
         private_directory(directory)
+    if needs_font():
+        try:
+            if install_font():
+                ctx.note("Installed the flag font. Close every window of this terminal and open it again to see flags.", "ok")
+        except (OSError, subprocess.SubprocessError) as exc:
+            ctx.warn(f"Could not install the flag font: {exc}")
 
 
 def run_checks(ctx: Context, *, online: bool = False) -> list[Check]:
     checks = [
         _check("ok" if sys.version_info >= (3, 12) else "fail", "Python", platform.python_version()),
-        *_openvpn(), _privileges(), _tunnel_device(), *_credentials(ctx), _profiles(ctx), *_folders(ctx), _ipv6(ctx), *_session(ctx),
+        *_openvpn(), _privileges(), _tunnel_device(), *_credentials(ctx), _profiles(ctx), *_folders(ctx), _ipv6(ctx), *_flags(), *_session(ctx),
     ]
     return [*checks, *_online(ctx)] if online else checks
 
@@ -176,6 +183,11 @@ def _ipv6(ctx: Context) -> Check:
     if choice == "allow":
         return _check("warn", "IPv6", "allowed, so it can bypass the VPN", "Remove FASTVPN_IPV6=allow")
     return _check("ok", "IPv6", "blocked while connected")
+
+
+def _flags() -> Iterator[Check]:
+    if needs_font() and not font_installed():
+        yield _check("info", "Country flags", "this terminal needs a small font to show them", "Run: fastvpn doctor --fix")
 
 
 def _session(ctx: Context) -> Iterator[Check]:

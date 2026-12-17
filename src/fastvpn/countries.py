@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-import re
-
 # Filenames use UK rather than the ISO code GB.
 NAMES: dict[str, str] = {
     "AD": "Andorra",
@@ -132,9 +130,3 @@ def country_name(code: str | None) -> str | None:
     if not code:
         return None
     return NAMES.get(code.upper(), code.upper())
-
-
-def flag(code: str | None) -> str:
-    """The flag emoji for a country code, or nothing if it is not one."""
-    code = {"UK": "GB"}.get(code or "", code or "")
-    return "".join(chr(0x1F1E6 + ord(char) - ord("A")) for char in code) if re.fullmatch("[A-Z]{2}", code) else ""
