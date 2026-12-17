@@ -107,6 +107,12 @@ fastvpn reconnect         # the last server again
 fastvpn disconnect        # no sudo needed
 ```
 
+The server is shown with its flag, FastVPN's short name for the city, and the country code:
+
+```text
+│ Server  🇲🇽 Queretaro (QRO), Mexico (MX) │
+```
+
 Shortcuts: `fastvpn -t` (random TCP), `fastvpn -u` (random UDP), `fastvpn -f NAME` (one profile). Add `-b` to any of them.
 
 OpenVPN needs root to create the tunnel, so `sudo` may ask for your **login** password. That is not your VPN password.
@@ -121,7 +127,7 @@ OpenVPN needs root to create the tunnel, so `sudo` may ask for your **login** pa
 | `connect [target]` | `up`, `c` | Connect to a country, city, or profile |
 | `disconnect` | `down`, `d` | Stop the VPN |
 | `reconnect` | | Connect to the last server again |
-| `status` | `st` | Connection, addresses, routing, and traffic |
+| `status` | `st` | Server with flag and short names, addresses, routing, and traffic |
 | `ip` | | Public IP address |
 | `list [text]` | `ls`, `search` | List and filter profiles |
 | `show PROFILE` | | One profile and its safety check |
@@ -193,6 +199,7 @@ Logs are in `~/.local/state/fastvpn/logs/`, readable only by you. Common problem
 ```bash
 fastvpn connect de --fastest -b -q || exit 1
 fastvpn status --format json | jq -r .connected
+fastvpn status --format json | jq -r .session.server.city_code    # QRO
 fastvpn list --country us --format csv > us.csv
 ```
 

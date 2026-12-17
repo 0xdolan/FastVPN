@@ -24,6 +24,7 @@ fastvpn logs --session last
 | Already connected | `fastvpn disconnect`, or add `--replace` |
 | The connection times out (exit code 4) | Try `--fastest`, or the other protocol: `-p tcp` often works where UDP is blocked |
 | OpenVPN did not stop | `fastvpn disconnect --force` |
+| Letters or boxes instead of a flag | Install an emoji font, such as `sudo apt install fonts-noto-color-emoji`, and reopen the terminal. Some terminals cannot show flags |
 | Connected, but names do not resolve | See [DNS](#dns) |
 | Connected, but some sites fail | See [IPv6](#ipv6) |
 

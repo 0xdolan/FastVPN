@@ -148,9 +148,11 @@ fastvpn list --format csv > servers.csv
 | `--summary` | Count profiles by country |
 | `--limit N` | Maximum rows |
 
+JSON output also has `city_code`, FastVPN's short name for the city, such as `BER`. It comes from the server address in the profile, and is `null` for profiles from elsewhere. Use it to read results: `connect` and the filters take country codes and city names, not city codes.
+
 ## show
 
-One profile: location, servers, and the result of the safety check. Exit code 1 means the profile would be refused.
+One profile: location with its flag and short names, servers, and the result of the safety check. Exit code 1 means the profile would be refused.
 
 ```bash
 fastvpn show NCVPN-DE-Berlin-TCP.ovpn
