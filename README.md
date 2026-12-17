@@ -28,42 +28,36 @@ The screenshots show example data, not a real account or connection. IP addresse
 
 ## Install
 
-You need Linux, Python 3.12 or newer, OpenVPN 2.5 or newer, `sudo`, and [uv](https://docs.astral.sh/uv/).
+You need Linux, OpenVPN 2.5 or newer, `sudo`, and [uv](https://docs.astral.sh/uv/getting-started/installation/). FastVPN runs on Python 3.12 or newer, and uv downloads Python if you don't have it.
 
 ```bash
-sudo apt install openvpn          # Debian, Ubuntu. Use your own package manager elsewhere
-git clone https://github.com/0xdolan/FastVPN.git ~/FastVPN
-cd ~/FastVPN
-uv sync
-uv run fastvpn setup
-```
-
-To run `fastvpn` from any folder, add **one** of these to `~/.zshrc` or `~/.bashrc` and open a new terminal:
-
-```bash
-# Put the command on PATH
-export PATH="$HOME/FastVPN/.venv/bin:$PATH"
-
-# Or use an alias that always uses this folder
-alias fastvpn='FASTVPN_ROOT=$HOME/FastVPN $HOME/FastVPN/.venv/bin/fastvpn'
-```
-
-To update, read the [changelog](CHANGELOG.md), then:
-
-```bash
-cd ~/FastVPN && git pull && uv sync
-```
-
-### Without a copy of the code
-
-Install the package from the [latest release](https://github.com/0xdolan/FastVPN/releases/latest). This puts `fastvpn` on your PATH:
-
-```bash
-uv tool install https://github.com/0xdolan/FastVPN/releases/download/v2.0.0/fastvpn-2.0.0-py3-none-any.whl
+sudo apt install openvpn git      # Debian, Ubuntu. Use your own package manager elsewhere
+uv tool install git+https://github.com/0xdolan/FastVPN
 fastvpn setup
 ```
 
-Your `.env` and profiles then go in the folders that `fastvpn paths` shows.
+That puts `fastvpn` on your PATH, so it works from any folder. If your shell can't find it, run `uv tool update-shell` and open a new terminal.
+
+| To | Run |
+| --- | --- |
+| Update, after reading the [changelog](CHANGELOG.md) | `uv tool upgrade fastvpn` |
+| Remove | `uv tool uninstall fastvpn` |
+
+Your `.env` and profiles stay in the folders that `fastvpn paths` shows.
+
+### From a copy of the code
+
+Use this to change the code, or to keep `.env` and the profiles in the same folder as the code:
+
+```bash
+git clone https://github.com/0xdolan/FastVPN.git ~/FastVPN
+uv tool install --editable ~/FastVPN
+fastvpn setup
+```
+
+To update, run `git -C ~/FastVPN pull`, then `uv tool install --reinstall --editable ~/FastVPN`.
+
+If you added a `fastvpn` alias or PATH line to `~/.zshrc` or `~/.bashrc` for an earlier version, delete it.
 
 ## Set up
 
@@ -75,7 +69,7 @@ Your `.env` and profiles then go in the folders that `fastvpn paths` shows.
 fastvpn creds set                 # asks, hides the password, writes .env as 0600
 ```
 
-Or copy the template and edit it:
+Or, in a copy of the code, copy the template and edit it:
 
 ```bash
 cp .env.example .env && chmod 600 .env

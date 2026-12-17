@@ -131,7 +131,7 @@ def capture(root: Path, name: str, words: list[str], width: int) -> None:
     real_checks = doctor.run_checks
 
     def checks(*args: Any, **options: Any) -> list[Any]:
-        example = {"Python": "3.14.4", "OpenVPN": "2.7.0 at /usr/sbin/openvpn", "DNS setup": "handled by OpenVPN",
+        example = {"Python": "3.15.2", "OpenVPN": "2.7.0 at /usr/sbin/openvpn", "DNS setup": "handled by OpenVPN",
                    "Root access": "/usr/bin/sudo starts OpenVPN", "Tunnel device": "/dev/net/tun",
                    "Log folder": "/home/alex/.local/state/fastvpn/logs", "Runtime folder": "/run/user/1000/fastvpn"}
         found = real_checks(*args, **options)
