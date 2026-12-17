@@ -12,10 +12,11 @@ from rich.prompt import Prompt
 from fastvpn.catalog import ServerFilter, describe_server, load_servers, select_servers, summarize
 from fastvpn.cli.context import Context
 from fastvpn.console import records_table
-from fastvpn.countries import country_name, flag
+from fastvpn.countries import country_name
 from fastvpn.credentials import load_env, settings
 from fastvpn.errors import EXIT_USAGE, FastVPNError
 from fastvpn.fetch import fetch_profile
+from fastvpn.flags import flag
 from fastvpn.models import Server, read_city_code
 from fastvpn.network import measure
 

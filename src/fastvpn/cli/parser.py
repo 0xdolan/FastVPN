@@ -265,7 +265,7 @@ def build_parser() -> tuple[argparse.ArgumentParser, dict[str, argparse.Argument
 
     doctor = add("doctor")
     doctor.add_argument("--online", action="store_true", help="Also test DNS, the download site, and one VPN server")
-    doctor.add_argument("--fix", action="store_true", help="Repair file permissions")
+    doctor.add_argument("--fix", action="store_true", help="Repair file permissions, and install the flag font if this terminal needs it")
 
     logs = add("logs")
     logs.add_argument("-n", "--lines", type=_count, default=50, metavar="N", help="Lines to show. 0 shows all. Default: 50")

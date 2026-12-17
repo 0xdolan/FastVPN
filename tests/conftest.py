@@ -50,6 +50,9 @@ def project(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Iterator[Path]:
         monkeypatch.setenv(f"FASTVPN_{name}_HOME", str(tmp_path / name.lower()))
     monkeypatch.setenv("FASTVPN_RUNTIME_DIR", str(tmp_path / "run"))
     monkeypatch.setenv("NO_COLOR", "1")
+    monkeypatch.setenv("XDG_DATA_HOME", str(tmp_path / "share"))  # Where fonts are installed.
+    monkeypatch.delenv("VTE_VERSION", raising=False)
+    monkeypatch.delenv("TERM_PROGRAM", raising=False)
     monkeypatch.setenv("COLUMNS", "160")
     log.configure(tmp_path / "state" / "logs")
     yield root

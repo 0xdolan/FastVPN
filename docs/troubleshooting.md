@@ -11,8 +11,8 @@ fastvpn logs --session last
 
 | What you see | What to do |
 | --- | --- |
-| `fastvpn: command not found` | Add it to your shell as shown in the [README](../README.md#install), or run `uv run fastvpn` in the project folder |
 | `fastvpn: command not found` | `uv tool update-shell`, then open a new terminal |
+| No flag next to the country, or two boxed letters | `fastvpn doctor --fix`, then close every window of the terminal and open it again. GNOME Terminal, Ptyxis, Terminator, and Tilix cannot draw flag emoji, so this installs a small font for them in `~/.local/share/fonts` |
 | An old version runs | `uv tool upgrade fastvpn`, then `fastvpn --version`. If it is still old, `type fastvpn` shows whether an alias is in the way |
 | No credentials found | `fastvpn creds set` |
 | Username or password rejected (exit code 3) | Use the VPN username and password from your FastVPN account. Then `fastvpn creds set`. `fastvpn creds show` tells you which file is used |
