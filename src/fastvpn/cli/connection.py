@@ -68,7 +68,7 @@ def _connect(ctx: Context, args: argparse.Namespace, server: Server) -> int:
     credentials = resolve_credentials(ctx.paths, explicit=ctx.env_file, ask=args.ask, lock=True)
     _make_room(ctx, replace=args.replace)
     private_directory(ctx.paths.state_dir)
-    ctx.note(f"Connecting to {server.location} over {server.protocol.upper()}")
+    ctx.note(f"Connecting to {place(server.to_dict())} over {server.protocol.upper()}")
     view = _LiveView(ctx)
     session = Session(ctx.paths, server, credentials, background=args.background, listener=view.update)
     if command[0].endswith("/sudo"):
@@ -121,7 +121,7 @@ def _show_plan(ctx: Context, server: Server, command: list[str]) -> int:
         return EXIT_OK
     ctx.out.print(
         mapping_panel("Dry run: nothing was started", [
-            ("Server", server.location),
+            ("Server", place(server.to_dict())),
             ("Profile", server.filename),
             ("Protocol", server.protocol.upper()),
             ("Credentials", login),
@@ -297,7 +297,7 @@ def status(ctx: Context, args: argparse.Namespace) -> int:
     elif ctx.human:
         ctx.out.print(status_view(ctx))
     else:
-        row = {"state": info.state if info else "DISCONNECTED", "location": place(info.server) if info else None,
+        row = {"state": info.state if info else "DISCONNECTED", "location": place(info.server, plain=True) if info else None,
                "tunnel_ip": info.tunnel_ip if info else None, **{key: (routing or {}).get(key) for key in ("ipv4", "ipv6")}}
         ctx.records([row], [(key, key) for key in row], title="", empty="", payload=payload)
     return EXIT_OK if payload["connected"] else EXIT_ERROR

@@ -119,7 +119,7 @@ fastvpn status --watch            # until Ctrl+C
 fastvpn status --format json
 ```
 
-It shows the server, addresses, time connected, and traffic, and whether IPv4 and IPv6 really go through the tunnel.
+It shows the server with its flag and FastVPN's short names, such as `🇲🇽 Queretaro (QRO), Mexico (MX)`, then the addresses, time connected, and traffic. It also tells you whether IPv4 and IPv6 really go through the tunnel.
 
 ## ip
 

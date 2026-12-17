@@ -8,8 +8,9 @@ import pytest
 
 from conftest import profile_text
 from fastvpn import fetch
-from fastvpn.catalog import ServerFilter, load_servers, parse_filename, select_servers
-from fastvpn.cli.selection import match_target
+from fastvpn.catalog import ServerFilter, describe_server, load_servers, parse_filename, select_servers
+from fastvpn.cli.selection import match_target, place
+from fastvpn.countries import flag
 from fastvpn.errors import FastVPNError
 from fastvpn.paths import resolve_paths
 
@@ -96,3 +97,18 @@ def test_oversized_member_is_rejected(tmp_path: Path, project: Path) -> None:
 def test_only_https_downloads(url: str, tmp_path: Path) -> None:
     with pytest.raises(FastVPNError):
         fetch.download(url, tmp_path / "out")
+
+
+def test_place_shows_flag_and_short_names(add_profile: Add) -> None:
+    server = describe_server(add_profile("NCVPN-MX-Queretaro-TCP.ovpn", profile_text(host="qro-c11.vpn.example.com")), "test", None)
+    record = server.to_dict()
+    assert place(record) == "🇲🇽 Queretaro (QRO), Mexico (MX)"
+    assert place({**record, "city_code": None}) == place(record)  # Saved before the field existed.
+    assert place(record, plain=True) == "Queretaro, Mexico"
+    assert flag("UK") == "🇬🇧" and flag(None) == flag("x1") == ""
+
+
+def test_place_without_a_known_code(add_profile: Add) -> None:
+    server = describe_server(add_profile("mine.ovpn", profile_text()), "test", None)
+    assert server.to_dict()["city_code"] is None
+    assert place(server.to_dict())

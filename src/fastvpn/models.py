@@ -2,8 +2,20 @@
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from pathlib import Path
+
+_CITY_CODE = re.compile(rb"^[ \t]*remote[ \t]+([a-z]{3})-[a-z0-9]+\.", re.MULTILINE)
+
+
+def read_city_code(path: Path) -> str | None:
+    """FastVPN's short name for a city, from the server host: ``qro-c11.vpn…`` is QRO."""
+    try:
+        found = _CITY_CODE.search(path.read_bytes())
+    except OSError:
+        return None
+    return found[1].decode().upper() if found else None
 
 
 @dataclass(frozen=True)
@@ -27,6 +39,7 @@ class Server:
             "country_code": self.country_code,
             "country": self.country,
             "city": self.city,
+            "city_code": read_city_code(self.path),
             "virtual": self.virtual,
             "filename": self.filename,
             "path": str(self.path),

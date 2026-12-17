@@ -12,11 +12,11 @@ from rich.prompt import Prompt
 from fastvpn.catalog import ServerFilter, describe_server, load_servers, select_servers, summarize
 from fastvpn.cli.context import Context
 from fastvpn.console import records_table
-from fastvpn.countries import country_name
+from fastvpn.countries import country_name, flag
 from fastvpn.credentials import load_env, settings
 from fastvpn.errors import EXIT_USAGE, FastVPNError
 from fastvpn.fetch import fetch_profile
-from fastvpn.models import Server
+from fastvpn.models import Server, read_city_code
 from fastvpn.network import measure
 
 SERVER_COLUMNS = (
@@ -117,7 +117,7 @@ def fastest(ctx: Context, servers: list[Server]) -> Server:
     server, latency = measure(servers)[0]
     if latency is None:
         raise FastVPNError("None of the matching servers answered.", hint="Check your internet connection: fastvpn doctor --online")
-    ctx.note(f"Fastest: {server.location} ({latency:.0f} ms)")
+    ctx.note(f"Fastest: {place(server.to_dict())} ({latency:.0f} ms)")
     return server
 
 
@@ -159,7 +159,13 @@ def _pick_country(ctx: Context, servers: list[Server]) -> list[Server]:
         ctx.warn(f"Nothing matches '{answer}'.")
 
 
-def place(record: dict[str, object]) -> str:
-    """Location text for a saved server record."""
-    country = record.get("country") or country_name(str(record.get("country_code") or "")) or ""
-    return ", ".join(str(part) for part in (record.get("city"), country) if part) or str(record.get("filename") or "Unknown")
+def place(record: dict[str, object], *, plain: bool = False) -> str:
+    """Location text for a server record: ``🇲🇽 Queretaro (QRO), Mexico (MX)``, or without the extras."""
+    code = str(record.get("country_code") or "")
+    country, city = record.get("country") or country_name(code), record.get("city")
+    if plain:
+        return ", ".join(str(part) for part in (city, country) if part) or str(record.get("filename") or "Unknown")
+    # Sessions saved by 2.0.0 before this field existed still name the profile.
+    city_code = record.get("city_code") or read_city_code(Path(str(record.get("path") or "")))
+    parts = [f"{name} ({short})" if short else str(name) for name, short in ((city, city_code), (country, code)) if name]
+    return f"{flag(code)} {', '.join(parts) or record.get('filename') or 'Unknown'}".strip()

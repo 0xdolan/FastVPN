@@ -12,7 +12,7 @@ from rich.text import Text
 from fastvpn.audit import read_profile
 from fastvpn.catalog import ServerFilter, load_servers, summarize
 from fastvpn.cli.context import Context
-from fastvpn.cli.selection import COUNTRY_COLUMNS, SERVER_COLUMNS, filter_from, find_profile, installed, match_target
+from fastvpn.cli.selection import COUNTRY_COLUMNS, SERVER_COLUMNS, filter_from, find_profile, installed, match_target, place
 from fastvpn.console import emit_json, mapping_panel
 from fastvpn.errors import EXIT_ERROR, EXIT_OK, EXIT_USAGE, FastVPNError
 from fastvpn.fetch import LOCAL_ARCHIVES, SOURCES, ImportReport, fetch_url, import_path
@@ -58,7 +58,7 @@ def show(ctx: Context, args: argparse.Namespace) -> int:
         emit_json(payload)
         return EXIT_OK if audit.ok else EXIT_ERROR
     rows: list[tuple[str, RenderableType]] = [
-        ("Location", server.location + (" (virtual)" if server.virtual else "")),
+        ("Location", place(server.to_dict()) + (" (virtual)" if server.virtual else "")),
         ("Protocol", Text(server.protocol.upper(), style=server.protocol if server.protocol in {"tcp", "udp"} else "")),
         ("Servers", _remotes(audit.remotes, everything=ctx.verbose)),
         ("File", str(server.path)),
