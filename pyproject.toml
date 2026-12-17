@@ -1,6 +1,6 @@
 [project]
 name = "fastvpn"
-version = "2.0.0"
+version = "2.0.1"
 description = "A safe, friendly command line for FastVPN and OpenVPN profiles on Linux."
 readme = "README.md"
 license = "GPL-3.0-or-later"
