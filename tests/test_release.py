@@ -28,8 +28,3 @@ def test_notes_hold_only_their_own_section(tmp_path: Path) -> None:
     changelog.write_text("## [1.1.0] - 2026-01-02\n\n## [1.0.0] - 2026-01-01\n\n- old\n")
     with pytest.raises(ValueError, match="CHANGELOG"):
         release_notes("v1.1.0", tmp_path)
-
-
-def test_readme_installs_the_current_version() -> None:
-    version = tomllib.loads((ROOT / "pyproject.toml").read_text())["project"]["version"]
-    assert f"/download/v{version}/fastvpn-{version}-py3-none-any.whl" in (ROOT / "README.md").read_text()

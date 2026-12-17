@@ -4,6 +4,11 @@ All notable changes to FastVPN. The format follows [Keep a Changelog](https://ke
 
 ## [Unreleased]
 
+### Changed
+
+- Python 3.15 is tested and is the default for development. Python 3.12 is still the oldest supported version.
+- The README installs FastVPN with `uv tool install`, which needs no alias or PATH line.
+
 ## [2.0.0] - 2026-12-16
 
 See "Upgrading from 1.x" in the README before you update.

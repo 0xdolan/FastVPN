@@ -12,7 +12,8 @@ fastvpn logs --session last
 | What you see | What to do |
 | --- | --- |
 | `fastvpn: command not found` | Add it to your shell as shown in the [README](../README.md#install), or run `uv run fastvpn` in the project folder |
-| An old version runs | `cd ~/FastVPN && uv sync`, then `fastvpn --version` |
+| `fastvpn: command not found` | `uv tool update-shell`, then open a new terminal |
+| An old version runs | `uv tool upgrade fastvpn`, then `fastvpn --version`. If it is still old, `type fastvpn` shows whether an alias is in the way |
 | No credentials found | `fastvpn creds set` |
 | Username or password rejected (exit code 3) | Use the VPN username and password from your FastVPN account. Then `fastvpn creds set`. `fastvpn creds show` tells you which file is used |
 | The password has `#`, quotes, or spaces | Put it in single quotes in `.env`, or let `fastvpn creds set` write it |

@@ -7,7 +7,7 @@ uv sync
 uv run pytest
 ```
 
-The tests need no root, network, account, or OpenVPN. Pull requests run them on Python 3.12, 3.13, and 3.14.
+The tests need no root, network, account, or OpenVPN. Pull requests run them on Python 3.12 to 3.15.
 
 Before you open a pull request:
 
@@ -48,7 +48,7 @@ For maintainers. Using 2.1.0 as the example:
    uv version --bump minor      # or major, or patch
    ```
 
-2. In `CHANGELOG.md`, add `## [2.1.0] - YYYY-MM-DD` below `## [Unreleased]`, so the unreleased notes fall under it. Update the links at the end of the file. In `README.md`, update the version in the `uv tool install` command.
+2. In `CHANGELOG.md`, add `## [2.1.0] - YYYY-MM-DD` below `## [Unreleased]`, so the unreleased notes fall under it. Update the links at the end of the file.
 
 3. Check it, then open a pull request from `develop` into `main`. Merge it with a merge commit, not a squash, so the branches stay in step:
 
