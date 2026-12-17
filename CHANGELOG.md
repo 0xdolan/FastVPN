@@ -4,6 +4,8 @@ All notable changes to FastVPN. The format follows [Keep a Changelog](https://ke
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-16
+
 ### Changed
 
 - Python 3.15 is tested and is the default for development. Python 3.12 is still the oldest supported version.
@@ -52,6 +54,7 @@ See "Upgrading from 1.x" in the README before you update.
 
 - The `fastvpn` command, which replaces the original connection script, to list, fetch, import, and connect profiles.
 
-[Unreleased]: https://github.com/0xdolan/FastVPN/compare/v2.0.0...HEAD
+[Unreleased]: https://github.com/0xdolan/FastVPN/compare/v2.0.1...HEAD
+[2.0.1]: https://github.com/0xdolan/FastVPN/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/0xdolan/FastVPN/releases/tag/v2.0.0
 [1.0.0]: https://github.com/0xdolan/FastVPN/tree/bf0521b
