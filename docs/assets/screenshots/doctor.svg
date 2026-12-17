@@ -1,0 +1,121 @@
+<svg class="rich-terminal" viewBox="0 0 1043 538.0" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    .fastvpn-doctor-matrix {
+        font-family: ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .fastvpn-doctor-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .fastvpn-doctor-r1 { fill: #3fb950;font-weight: bold }
+.fastvpn-doctor-r2 { fill: #e6edf3 }
+.fastvpn-doctor-r3 { fill: #ff864a;font-weight: bold }
+.fastvpn-doctor-r4 { fill: #6e7681 }
+.fastvpn-doctor-r5 { fill: #8f959b }
+    </style>
+
+    <defs>
+    <clipPath id="fastvpn-doctor-clip-terminal">
+      <rect x="0" y="0" width="1023.8" height="487.0" />
+    </clipPath>
+    <clipPath id="fastvpn-doctor-line-0">
+    <rect x="0" y="1.5" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-1">
+    <rect x="0" y="25.9" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-2">
+    <rect x="0" y="50.3" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-3">
+    <rect x="0" y="74.7" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-4">
+    <rect x="0" y="99.1" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-5">
+    <rect x="0" y="123.5" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-6">
+    <rect x="0" y="147.9" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-7">
+    <rect x="0" y="172.3" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-8">
+    <rect x="0" y="196.7" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-9">
+    <rect x="0" y="221.1" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-10">
+    <rect x="0" y="245.5" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-11">
+    <rect x="0" y="269.9" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-12">
+    <rect x="0" y="294.3" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-13">
+    <rect x="0" y="318.7" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-14">
+    <rect x="0" y="343.1" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-15">
+    <rect x="0" y="367.5" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-16">
+    <rect x="0" y="391.9" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-17">
+    <rect x="0" y="416.3" width="1024.8" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-doctor-line-18">
+    <rect x="0" y="440.7" width="1024.8" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0d1117" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1041" height="536" rx="8"/><text class="fastvpn-doctor-title" fill="#e6edf3" text-anchor="middle" x="520" y="27">FastVPN</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+
+    <g transform="translate(9, 41)" clip-path="url(#fastvpn-doctor-clip-terminal)">
+
+    <g class="fastvpn-doctor-matrix">
+    <text class="fastvpn-doctor-r1" x="0" y="20" textLength="12.2" clip-path="url(#fastvpn-doctor-line-0)">$</text><text class="fastvpn-doctor-r2" x="12.2" y="20" textLength="183" clip-path="url(#fastvpn-doctor-line-0)">&#160;fastvpn&#160;doctor</text><text class="fastvpn-doctor-r2" x="1024.8" y="20" textLength="12.2" clip-path="url(#fastvpn-doctor-line-0)">
+</text><text class="fastvpn-doctor-r3" x="0" y="44.4" textLength="988.2" clip-path="url(#fastvpn-doctor-line-1)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;FastVPN&#160;checks&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r2" x="1024.8" y="44.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-1)">
+</text><text class="fastvpn-doctor-r4" x="0" y="68.8" textLength="988.2" clip-path="url(#fastvpn-doctor-line-2)">╭────────┬─────────────────┬────────────────────────────────────────────────────╮</text><text class="fastvpn-doctor-r2" x="1024.8" y="68.8" textLength="12.2" clip-path="url(#fastvpn-doctor-line-2)">
+</text><text class="fastvpn-doctor-r4" x="0" y="93.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-3)">│</text><text class="fastvpn-doctor-r3" x="24.4" y="93.2" textLength="73.2" clip-path="url(#fastvpn-doctor-line-3)">Result</text><text class="fastvpn-doctor-r4" x="109.8" y="93.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-3)">│</text><text class="fastvpn-doctor-r3" x="134.2" y="93.2" textLength="183" clip-path="url(#fastvpn-doctor-line-3)">Check&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="329.4" y="93.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-3)">│</text><text class="fastvpn-doctor-r3" x="353.8" y="93.2" textLength="610" clip-path="url(#fastvpn-doctor-line-3)">Detail&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="976" y="93.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-3)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="93.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-3)">
+</text><text class="fastvpn-doctor-r4" x="0" y="117.6" textLength="988.2" clip-path="url(#fastvpn-doctor-line-4)">├────────┼─────────────────┼────────────────────────────────────────────────────┤</text><text class="fastvpn-doctor-r2" x="1024.8" y="117.6" textLength="12.2" clip-path="url(#fastvpn-doctor-line-4)">
+</text><text class="fastvpn-doctor-r4" x="0" y="142" textLength="12.2" clip-path="url(#fastvpn-doctor-line-5)">│</text><text class="fastvpn-doctor-r1" x="24.4" y="142" textLength="73.2" clip-path="url(#fastvpn-doctor-line-5)">✓&#160;ok&#160;&#160;</text><text class="fastvpn-doctor-r4" x="109.8" y="142" textLength="12.2" clip-path="url(#fastvpn-doctor-line-5)">│</text><text class="fastvpn-doctor-r2" x="134.2" y="142" textLength="183" clip-path="url(#fastvpn-doctor-line-5)">Python&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="329.4" y="142" textLength="12.2" clip-path="url(#fastvpn-doctor-line-5)">│</text><text class="fastvpn-doctor-r2" x="353.8" y="142" textLength="610" clip-path="url(#fastvpn-doctor-line-5)">3.14.4&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="976" y="142" textLength="12.2" clip-path="url(#fastvpn-doctor-line-5)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="142" textLength="12.2" clip-path="url(#fastvpn-doctor-line-5)">
+</text><text class="fastvpn-doctor-r4" x="0" y="166.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-6)">│</text><text class="fastvpn-doctor-r1" x="24.4" y="166.4" textLength="73.2" clip-path="url(#fastvpn-doctor-line-6)">✓&#160;ok&#160;&#160;</text><text class="fastvpn-doctor-r4" x="109.8" y="166.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-6)">│</text><text class="fastvpn-doctor-r2" x="134.2" y="166.4" textLength="183" clip-path="url(#fastvpn-doctor-line-6)">OpenVPN&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="329.4" y="166.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-6)">│</text><text class="fastvpn-doctor-r2" x="353.8" y="166.4" textLength="610" clip-path="url(#fastvpn-doctor-line-6)">2.7.0&#160;at&#160;/usr/sbin/openvpn&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="976" y="166.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-6)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="166.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-6)">
+</text><text class="fastvpn-doctor-r4" x="0" y="190.8" textLength="12.2" clip-path="url(#fastvpn-doctor-line-7)">│</text><text class="fastvpn-doctor-r1" x="24.4" y="190.8" textLength="73.2" clip-path="url(#fastvpn-doctor-line-7)">✓&#160;ok&#160;&#160;</text><text class="fastvpn-doctor-r4" x="109.8" y="190.8" textLength="12.2" clip-path="url(#fastvpn-doctor-line-7)">│</text><text class="fastvpn-doctor-r2" x="134.2" y="190.8" textLength="183" clip-path="url(#fastvpn-doctor-line-7)">DNS&#160;setup&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="329.4" y="190.8" textLength="12.2" clip-path="url(#fastvpn-doctor-line-7)">│</text><text class="fastvpn-doctor-r2" x="353.8" y="190.8" textLength="610" clip-path="url(#fastvpn-doctor-line-7)">handled&#160;by&#160;OpenVPN&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="976" y="190.8" textLength="12.2" clip-path="url(#fastvpn-doctor-line-7)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="190.8" textLength="12.2" clip-path="url(#fastvpn-doctor-line-7)">
+</text><text class="fastvpn-doctor-r4" x="0" y="215.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-8)">│</text><text class="fastvpn-doctor-r1" x="24.4" y="215.2" textLength="73.2" clip-path="url(#fastvpn-doctor-line-8)">✓&#160;ok&#160;&#160;</text><text class="fastvpn-doctor-r4" x="109.8" y="215.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-8)">│</text><text class="fastvpn-doctor-r2" x="134.2" y="215.2" textLength="183" clip-path="url(#fastvpn-doctor-line-8)">Root&#160;access&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="329.4" y="215.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-8)">│</text><text class="fastvpn-doctor-r2" x="353.8" y="215.2" textLength="610" clip-path="url(#fastvpn-doctor-line-8)">/usr/bin/sudo&#160;starts&#160;OpenVPN&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="976" y="215.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-8)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="215.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-8)">
+</text><text class="fastvpn-doctor-r4" x="0" y="239.6" textLength="12.2" clip-path="url(#fastvpn-doctor-line-9)">│</text><text class="fastvpn-doctor-r1" x="24.4" y="239.6" textLength="73.2" clip-path="url(#fastvpn-doctor-line-9)">✓&#160;ok&#160;&#160;</text><text class="fastvpn-doctor-r4" x="109.8" y="239.6" textLength="12.2" clip-path="url(#fastvpn-doctor-line-9)">│</text><text class="fastvpn-doctor-r2" x="134.2" y="239.6" textLength="183" clip-path="url(#fastvpn-doctor-line-9)">Tunnel&#160;device&#160;&#160;</text><text class="fastvpn-doctor-r4" x="329.4" y="239.6" textLength="12.2" clip-path="url(#fastvpn-doctor-line-9)">│</text><text class="fastvpn-doctor-r2" x="353.8" y="239.6" textLength="610" clip-path="url(#fastvpn-doctor-line-9)">/dev/net/tun&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="976" y="239.6" textLength="12.2" clip-path="url(#fastvpn-doctor-line-9)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="239.6" textLength="12.2" clip-path="url(#fastvpn-doctor-line-9)">
+</text><text class="fastvpn-doctor-r4" x="0" y="264" textLength="12.2" clip-path="url(#fastvpn-doctor-line-10)">│</text><text class="fastvpn-doctor-r1" x="24.4" y="264" textLength="73.2" clip-path="url(#fastvpn-doctor-line-10)">✓&#160;ok&#160;&#160;</text><text class="fastvpn-doctor-r4" x="109.8" y="264" textLength="12.2" clip-path="url(#fastvpn-doctor-line-10)">│</text><text class="fastvpn-doctor-r2" x="134.2" y="264" textLength="183" clip-path="url(#fastvpn-doctor-line-10)">Credentials&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="329.4" y="264" textLength="12.2" clip-path="url(#fastvpn-doctor-line-10)">│</text><text class="fastvpn-doctor-r2" x="353.8" y="264" textLength="610" clip-path="url(#fastvpn-doctor-line-10)">username&#160;and&#160;password&#160;from&#160;/home/alex/FastVPN/.env</text><text class="fastvpn-doctor-r4" x="976" y="264" textLength="12.2" clip-path="url(#fastvpn-doctor-line-10)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="264" textLength="12.2" clip-path="url(#fastvpn-doctor-line-10)">
+</text><text class="fastvpn-doctor-r4" x="0" y="288.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-11)">│</text><text class="fastvpn-doctor-r1" x="24.4" y="288.4" textLength="73.2" clip-path="url(#fastvpn-doctor-line-11)">✓&#160;ok&#160;&#160;</text><text class="fastvpn-doctor-r4" x="109.8" y="288.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-11)">│</text><text class="fastvpn-doctor-r2" x="134.2" y="288.4" textLength="183" clip-path="url(#fastvpn-doctor-line-11)">Env&#160;file&#160;access</text><text class="fastvpn-doctor-r4" x="329.4" y="288.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-11)">│</text><text class="fastvpn-doctor-r2" x="353.8" y="288.4" textLength="610" clip-path="url(#fastvpn-doctor-line-11)">only&#160;you&#160;(600)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="976" y="288.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-11)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="288.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-11)">
+</text><text class="fastvpn-doctor-r4" x="0" y="312.8" textLength="12.2" clip-path="url(#fastvpn-doctor-line-12)">│</text><text class="fastvpn-doctor-r1" x="24.4" y="312.8" textLength="73.2" clip-path="url(#fastvpn-doctor-line-12)">✓&#160;ok&#160;&#160;</text><text class="fastvpn-doctor-r4" x="109.8" y="312.8" textLength="12.2" clip-path="url(#fastvpn-doctor-line-12)">│</text><text class="fastvpn-doctor-r2" x="134.2" y="312.8" textLength="183" clip-path="url(#fastvpn-doctor-line-12)">Profiles&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="329.4" y="312.8" textLength="12.2" clip-path="url(#fastvpn-doctor-line-12)">│</text><text class="fastvpn-doctor-r2" x="353.8" y="312.8" textLength="610" clip-path="url(#fastvpn-doctor-line-12)">24&#160;installed,&#160;all&#160;pass&#160;the&#160;safety&#160;check&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="976" y="312.8" textLength="12.2" clip-path="url(#fastvpn-doctor-line-12)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="312.8" textLength="12.2" clip-path="url(#fastvpn-doctor-line-12)">
+</text><text class="fastvpn-doctor-r4" x="0" y="337.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-13)">│</text><text class="fastvpn-doctor-r1" x="24.4" y="337.2" textLength="73.2" clip-path="url(#fastvpn-doctor-line-13)">✓&#160;ok&#160;&#160;</text><text class="fastvpn-doctor-r4" x="109.8" y="337.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-13)">│</text><text class="fastvpn-doctor-r2" x="134.2" y="337.2" textLength="183" clip-path="url(#fastvpn-doctor-line-13)">Log&#160;folder&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="329.4" y="337.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-13)">│</text><text class="fastvpn-doctor-r2" x="353.8" y="337.2" textLength="610" clip-path="url(#fastvpn-doctor-line-13)">/home/alex/.local/state/fastvpn/logs&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="976" y="337.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-13)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="337.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-13)">
+</text><text class="fastvpn-doctor-r4" x="0" y="361.6" textLength="12.2" clip-path="url(#fastvpn-doctor-line-14)">│</text><text class="fastvpn-doctor-r1" x="24.4" y="361.6" textLength="73.2" clip-path="url(#fastvpn-doctor-line-14)">✓&#160;ok&#160;&#160;</text><text class="fastvpn-doctor-r4" x="109.8" y="361.6" textLength="12.2" clip-path="url(#fastvpn-doctor-line-14)">│</text><text class="fastvpn-doctor-r2" x="134.2" y="361.6" textLength="183" clip-path="url(#fastvpn-doctor-line-14)">Runtime&#160;folder&#160;</text><text class="fastvpn-doctor-r4" x="329.4" y="361.6" textLength="12.2" clip-path="url(#fastvpn-doctor-line-14)">│</text><text class="fastvpn-doctor-r2" x="353.8" y="361.6" textLength="610" clip-path="url(#fastvpn-doctor-line-14)">/run/user/1000/fastvpn&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="976" y="361.6" textLength="12.2" clip-path="url(#fastvpn-doctor-line-14)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="361.6" textLength="12.2" clip-path="url(#fastvpn-doctor-line-14)">
+</text><text class="fastvpn-doctor-r4" x="0" y="386" textLength="12.2" clip-path="url(#fastvpn-doctor-line-15)">│</text><text class="fastvpn-doctor-r1" x="24.4" y="386" textLength="73.2" clip-path="url(#fastvpn-doctor-line-15)">✓&#160;ok&#160;&#160;</text><text class="fastvpn-doctor-r4" x="109.8" y="386" textLength="12.2" clip-path="url(#fastvpn-doctor-line-15)">│</text><text class="fastvpn-doctor-r2" x="134.2" y="386" textLength="183" clip-path="url(#fastvpn-doctor-line-15)">IPv6&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="329.4" y="386" textLength="12.2" clip-path="url(#fastvpn-doctor-line-15)">│</text><text class="fastvpn-doctor-r2" x="353.8" y="386" textLength="610" clip-path="url(#fastvpn-doctor-line-15)">blocked&#160;while&#160;connected&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="976" y="386" textLength="12.2" clip-path="url(#fastvpn-doctor-line-15)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="386" textLength="12.2" clip-path="url(#fastvpn-doctor-line-15)">
+</text><text class="fastvpn-doctor-r4" x="0" y="410.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-16)">│</text><text class="fastvpn-doctor-r5" x="24.4" y="410.4" textLength="73.2" clip-path="url(#fastvpn-doctor-line-16)">·&#160;info</text><text class="fastvpn-doctor-r4" x="109.8" y="410.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-16)">│</text><text class="fastvpn-doctor-r2" x="134.2" y="410.4" textLength="183" clip-path="url(#fastvpn-doctor-line-16)">Connection&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="329.4" y="410.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-16)">│</text><text class="fastvpn-doctor-r2" x="353.8" y="410.4" textLength="610" clip-path="url(#fastvpn-doctor-line-16)">not&#160;connected&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r4" x="976" y="410.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-16)">│</text><text class="fastvpn-doctor-r2" x="1024.8" y="410.4" textLength="12.2" clip-path="url(#fastvpn-doctor-line-16)">
+</text><text class="fastvpn-doctor-r4" x="0" y="434.8" textLength="988.2" clip-path="url(#fastvpn-doctor-line-17)">╰────────┴─────────────────┴────────────────────────────────────────────────────╯</text><text class="fastvpn-doctor-r2" x="1024.8" y="434.8" textLength="12.2" clip-path="url(#fastvpn-doctor-line-17)">
+</text><text class="fastvpn-doctor-r5" x="0" y="459.2" textLength="988.2" clip-path="url(#fastvpn-doctor-line-18)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;12&#160;shown&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-doctor-r2" x="1024.8" y="459.2" textLength="12.2" clip-path="url(#fastvpn-doctor-line-18)">
+</text><text class="fastvpn-doctor-r1" x="0" y="483.6" textLength="207.4" clip-path="url(#fastvpn-doctor-line-19)">Ready&#160;to&#160;connect.</text><text class="fastvpn-doctor-r2" x="1024.8" y="483.6" textLength="12.2" clip-path="url(#fastvpn-doctor-line-19)">
+</text>
+    </g>
+    </g>
+</svg>

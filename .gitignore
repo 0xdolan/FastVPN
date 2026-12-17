@@ -160,11 +160,17 @@ cython_debug/
 #.idea/
 .DS_Store
 
-# FastVPN local secrets and downloaded server archives
+# FastVPN secrets. Only the empty template is committed.
+.env.*
+*.env
+!.env.example
 credentials.txt
 credentials_*.txt
-/groupedServerList.zip
-/serverListTCP.zip
-/serverListUDP.zip
+
+# FastVPN profiles, downloaded archives, and saved reports
+/profiles/
 /tcp/
 /udp/
+/*.ovpn
+/*.zip
+/fastvpn-report*.txt

@@ -1,114 +1,103 @@
-"""Resolve project, data, config, and cache directories."""
+"""Resolve project, data, config, cache, state, and runtime directories."""
 
 from __future__ import annotations
 
 import os
+import stat
+import tempfile
+import tomllib
 from pathlib import Path
 
+from fastvpn.errors import FastVPNError
 from fastvpn.models import AppPaths
 
 
-def config_directory() -> Path:
-    override = os.environ.get("FASTVPN_CONFIG_HOME")
+def _base(override: str, xdg: str, fallback: Path) -> Path:
+    value = os.environ.get(override)
+    if value:
+        return Path(value).expanduser().resolve()
+    base = os.environ.get(xdg)
+    return (Path(base).expanduser() if base else fallback) / "fastvpn"
+
+
+def _runtime_directory(state_dir: Path) -> Path:
+    override = os.environ.get("FASTVPN_RUNTIME_DIR")
     if override:
-        return Path(override).expanduser()
-    base = os.environ.get("XDG_CONFIG_HOME")
-    root = Path(base).expanduser() if base else Path.home() / ".config"
-    return root / "fastvpn"
+        return Path(override).expanduser().resolve()
+    base = os.environ.get("XDG_RUNTIME_DIR")
+    if base and Path(base).is_dir():
+        return Path(base) / "fastvpn"
+    return state_dir / "run"
 
 
-def data_directory() -> Path:
-    override = os.environ.get("FASTVPN_DATA_HOME")
-    if override:
-        return Path(override).expanduser()
-    base = os.environ.get("XDG_DATA_HOME")
-    root = Path(base).expanduser() if base else Path.home() / ".local" / "share"
-    return root / "fastvpn"
-
-
-def cache_directory() -> Path:
-    override = os.environ.get("FASTVPN_CACHE_HOME")
-    if override:
-        return Path(override).expanduser()
-    base = os.environ.get("XDG_CACHE_HOME")
-    root = Path(base).expanduser() if base else Path.home() / ".cache"
-    return root / "fastvpn"
-
-
-def _is_project(path: Path) -> bool:
-    if (path / "tcp").is_dir() or (path / "udp").is_dir():
-        return True
-    manifest = path / "pyproject.toml"
-    if not manifest.is_file():
-        return False
+def _is_checkout(path: Path) -> bool:
     try:
-        text = manifest.read_text(encoding="utf-8", errors="ignore")
-    except OSError:
+        with (path / "pyproject.toml").open("rb") as handle:
+            return tomllib.load(handle).get("project", {}).get("name") == "fastvpn"
+    except (OSError, tomllib.TOMLDecodeError, UnicodeDecodeError):
         return False
-    return 'name = "fastvpn"' in text or "name = 'fastvpn'" in text
 
 
-def find_project(start: Path) -> Path | None:
-    for candidate in (start, *start.parents):
-        if _is_project(candidate):
+def find_project(cwd: Path) -> Path | None:
+    """Return the FastVPN checkout around ``cwd``, or the one this code runs from."""
+    for candidate in (cwd, *cwd.parents):
+        if _is_checkout(candidate):
             return candidate
-    return None
+    source = Path(__file__).resolve().parents[2]
+    return source if _is_checkout(source) else None
 
 
-def resolve_paths(
-    root: Path | None,
-    extra: list[Path] | None = None,
-    cwd: Path | None = None,
-) -> AppPaths:
+def resolve_paths(root: Path | None = None, *, cwd: Path | None = None) -> AppPaths:
     """Choose which directories are scanned and where new profiles are written.
 
-    ``FASTVPN_ROOT`` and ``--root`` select a single server root. Without them,
-    the project that contains ``tcp/`` or ``udp/`` is scanned together with the
-    user data directory.
+    ``--root`` and ``FASTVPN_ROOT`` select one root and nothing else. Without
+    them, the checkout is scanned together with the user data directory.
     """
-    extra = extra or []
-    cwd = (cwd or Path.cwd()).resolve()
-    config_dir = config_directory()
-    data_dir = data_directory()
-    cache_dir = cache_directory()
-
-    env_value = os.environ.get("FASTVPN_ROOT")
-    env_root = Path(env_value).expanduser().resolve() if env_value else None
-    explicit = root.expanduser().resolve() if root is not None else None
-
-    scan: list[tuple[Path, str]] = []
-    seen: set[Path] = set()
-
-    def add(path: Path, label: str) -> None:
-        resolved = path.expanduser().resolve()
-        if resolved in seen:
-            return
-        seen.add(resolved)
-        scan.append((resolved, label))
-
-    for item in extra:
-        add(item, "extra")
-
-    if explicit is not None:
-        primary = explicit
-        add(explicit, "root")
-    elif env_root is not None:
-        primary = env_root
-        add(env_root, "root")
+    data_dir = _base("FASTVPN_DATA_HOME", "XDG_DATA_HOME", Path.home() / ".local" / "share")
+    state_dir = _base("FASTVPN_STATE_HOME", "XDG_STATE_HOME", Path.home() / ".local" / "state")
+    env_root = os.environ.get("FASTVPN_ROOT")
+    if root is None and env_root:
+        root = Path(env_root)
+    if root is not None:
+        primary = root.expanduser().resolve()
+        scan: tuple[tuple[Path, str], ...] = ((primary, "root"),)
     else:
-        project = find_project(cwd)
+        project = find_project((cwd or Path.cwd()).resolve())
+        primary = project or data_dir
+        scan = ((data_dir, "data"),)
         if project is not None:
-            primary = project
-            add(project, "project")
-        else:
-            primary = data_dir
-        add(data_dir, "data")
-
+            scan = ((project, "project"), *scan)
     return AppPaths(
-        primary_root=primary,
-        scan_roots=tuple(scan),
-        config_dir=config_dir,
-        credentials_dir=config_dir / "credentials",
-        cache_dir=cache_dir,
-        project_credentials=primary / "credentials.txt",
+        root=primary,
+        scan_roots=scan,
+        config_dir=_base("FASTVPN_CONFIG_HOME", "XDG_CONFIG_HOME", Path.home() / ".config"),
+        cache_dir=_base("FASTVPN_CACHE_HOME", "XDG_CACHE_HOME", Path.home() / ".cache"),
+        state_dir=state_dir,
+        runtime_dir=_runtime_directory(state_dir),
     )
+
+
+def private_directory(path: Path) -> Path:
+    """Create ``path`` as 0700 and refuse one that another user controls."""
+    path.mkdir(parents=True, exist_ok=True, mode=0o700)
+    info = path.lstat()
+    if not stat.S_ISDIR(info.st_mode) or info.st_uid != os.geteuid():
+        raise FastVPNError(f"{path} must be a real directory that you own.")
+    if stat.S_IMODE(info.st_mode) != 0o700:
+        path.chmod(0o700)
+    return path
+
+
+def write_private(path: Path, data: bytes, *, mode: int = 0o600) -> None:
+    """Replace ``path`` atomically, never exposing a partial or readable file."""
+    fd, name = tempfile.mkstemp(prefix=f".{path.name}.", dir=path.parent)  # created 0600
+    try:
+        with os.fdopen(fd, "wb") as handle:
+            handle.write(data)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.chmod(name, mode)
+        os.replace(name, path)
+    except BaseException:
+        Path(name).unlink(missing_ok=True)
+        raise

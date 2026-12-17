@@ -14,7 +14,8 @@ _FILENAME = re.compile(
     r"^NCVPN-(?P<code>[A-Za-z]{2})-(?P<city>.+)-(?P<proto>TCP|UDP)\.ovpn$",
     re.IGNORECASE,
 )
-_LAYOUT = ("tcp", "udp", "imported")
+_PROTO = re.compile(r"^[ \t]*proto[ \t]+(tcp|udp)", re.IGNORECASE | re.MULTILINE)
+LAYOUT = ("tcp", "udp", "imported")
 
 
 def parse_filename(name: str) -> tuple[str | None, str | None, str | None, bool]:
@@ -33,73 +34,20 @@ def parse_filename(name: str) -> tuple[str | None, str | None, str | None, bool]
 
 def sniff_proto(path: Path) -> str | None:
     try:
-        lines = path.read_text(encoding="utf-8", errors="ignore").splitlines()
+        with path.open("rb") as handle:
+            return _sniff(handle.read(8000))
     except OSError:
         return None
-    return _proto_in_lines(lines)
 
 
 def protocol_from_bytes(filename: str, data: bytes) -> str:
     _code, _city, proto, _virtual = parse_filename(filename)
-    if proto in {"tcp", "udp"}:
-        return proto
-    text = data[:8000].decode("utf-8", errors="ignore")
-    sniffed = _proto_in_lines(text.splitlines())
-    if sniffed:
-        return sniffed
-    return "imported"
+    return proto or _sniff(data[:8000]) or "imported"
 
 
-def _proto_in_lines(lines: list[str]) -> str | None:
-    for index, line in enumerate(lines):
-        if index > 80:
-            break
-        stripped = line.strip()
-        if not stripped or stripped.startswith(("#", ";")):
-            continue
-        if stripped.startswith("<"):
-            break
-        parts = stripped.split()
-        if parts and parts[0] == "proto" and len(parts) > 1 and parts[1].lower() in {"tcp", "udp"}:
-            return parts[1].lower()
-    return None
-
-
-def read_profile(path: Path) -> dict[str, object]:
-    """Read connection metadata, stopping before embedded certificates."""
-    try:
-        lines = path.read_text(encoding="utf-8", errors="ignore").splitlines()
-    except OSError as exc:
-        raise FastVPNError(f"Could not read {path}: {exc.strerror}") from exc
-
-    proto: str | None = None
-    remotes: list[dict[str, str]] = []
-    remote_random = False
-    auth_user_pass = False
-    for line in lines:
-        stripped = line.strip()
-        if not stripped or stripped.startswith(("#", ";")):
-            continue
-        if stripped.startswith("<"):
-            break
-        parts = stripped.split()
-        command = parts[0]
-        if command == "proto" and len(parts) > 1:
-            proto = parts[1].lower()
-        elif command == "remote" and len(parts) > 1:
-            port = parts[2] if len(parts) > 2 and parts[2].isdigit() else ""
-            remotes.append({"host": parts[1], "port": port})
-        elif command == "remote-random":
-            remote_random = True
-        elif command == "auth-user-pass":
-            auth_user_pass = True
-    return {
-        "proto": proto,
-        "remotes": remotes,
-        "remote_count": len(remotes),
-        "remote_random": remote_random,
-        "auth_user_pass": auth_user_pass,
-    }
+def _sniff(data: bytes) -> str | None:
+    match = _PROTO.search(data.decode("utf-8", errors="ignore"))
+    return match.group(1).lower() if match else None
 
 
 def describe_server(path: Path, source: str, parent_proto: str | None) -> Server:
@@ -120,25 +68,20 @@ def describe_server(path: Path, source: str, parent_proto: str | None) -> Server
 
 
 def _iter_profiles(root: Path) -> list[tuple[Path, str | None]]:
-    if not root.is_dir():
-        return []
-    has_layout = any((root / name).is_dir() for name in _LAYOUT)
+    """List profiles in ``profiles/<proto>/``, then in the older ``<proto>/`` layout."""
     found: list[tuple[Path, str | None]] = []
-    if has_layout:
-        folders = [(name, name if name in {"tcp", "udp"} else None) for name in _LAYOUT]
-    else:
-        folders = [(".", None)]
-    for folder, parent_proto in folders:
-        directory = root if folder == "." else root / folder
-        if not directory.is_dir():
-            continue
-        try:
-            entries = list(directory.iterdir())
-        except OSError as exc:
-            raise FastVPNError(f"Could not read {directory}: {exc.strerror}") from exc
-        for path in entries:
-            if path.is_file() and path.suffix.lower() == ".ovpn":
-                found.append((path, parent_proto))
+    for base in (root / "profiles", root):
+        for name in LAYOUT:
+            directory = base / name
+            if not directory.is_dir():
+                continue
+            try:
+                entries = sorted(directory.iterdir())
+            except OSError as exc:
+                raise FastVPNError(f"Could not read {directory}: {exc.strerror}") from exc
+            for path in entries:
+                if path.suffix.lower() == ".ovpn" and path.name.isprintable() and path.is_file():
+                    found.append((path, name if name != "imported" else None))
     return found
 
 

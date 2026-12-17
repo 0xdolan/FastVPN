@@ -1,0 +1,177 @@
+<svg class="rich-terminal" viewBox="0 0 1141 879.5999999999999" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    .fastvpn-overview-matrix {
+        font-family: ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .fastvpn-overview-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .fastvpn-overview-r1 { fill: #3fb950;font-weight: bold }
+.fastvpn-overview-r2 { fill: #e6edf3 }
+.fastvpn-overview-r3 { fill: #ff864a;font-weight: bold }
+.fastvpn-overview-r4 { fill: #8f959b }
+.fastvpn-overview-r5 { fill: #39c5cf }
+    </style>
+
+    <defs>
+    <clipPath id="fastvpn-overview-clip-terminal">
+      <rect x="0" y="0" width="1121.3999999999999" height="828.5999999999999" />
+    </clipPath>
+    <clipPath id="fastvpn-overview-line-0">
+    <rect x="0" y="1.5" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-1">
+    <rect x="0" y="25.9" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-2">
+    <rect x="0" y="50.3" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-3">
+    <rect x="0" y="74.7" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-4">
+    <rect x="0" y="99.1" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-5">
+    <rect x="0" y="123.5" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-6">
+    <rect x="0" y="147.9" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-7">
+    <rect x="0" y="172.3" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-8">
+    <rect x="0" y="196.7" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-9">
+    <rect x="0" y="221.1" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-10">
+    <rect x="0" y="245.5" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-11">
+    <rect x="0" y="269.9" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-12">
+    <rect x="0" y="294.3" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-13">
+    <rect x="0" y="318.7" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-14">
+    <rect x="0" y="343.1" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-15">
+    <rect x="0" y="367.5" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-16">
+    <rect x="0" y="391.9" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-17">
+    <rect x="0" y="416.3" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-18">
+    <rect x="0" y="440.7" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-19">
+    <rect x="0" y="465.1" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-20">
+    <rect x="0" y="489.5" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-21">
+    <rect x="0" y="513.9" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-22">
+    <rect x="0" y="538.3" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-23">
+    <rect x="0" y="562.7" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-24">
+    <rect x="0" y="587.1" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-25">
+    <rect x="0" y="611.5" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-26">
+    <rect x="0" y="635.9" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-27">
+    <rect x="0" y="660.3" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-28">
+    <rect x="0" y="684.7" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-29">
+    <rect x="0" y="709.1" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-30">
+    <rect x="0" y="733.5" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-31">
+    <rect x="0" y="757.9" width="1122.4" height="24.65"/>
+            </clipPath>
+<clipPath id="fastvpn-overview-line-32">
+    <rect x="0" y="782.3" width="1122.4" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0d1117" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1139" height="877.6" rx="8"/><text class="fastvpn-overview-title" fill="#e6edf3" text-anchor="middle" x="569" y="27">FastVPN</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+
+    <g transform="translate(9, 41)" clip-path="url(#fastvpn-overview-clip-terminal)">
+
+    <g class="fastvpn-overview-matrix">
+    <text class="fastvpn-overview-r1" x="0" y="20" textLength="12.2" clip-path="url(#fastvpn-overview-line-0)">$</text><text class="fastvpn-overview-r2" x="12.2" y="20" textLength="158.6" clip-path="url(#fastvpn-overview-line-0)">&#160;fastvpn&#160;help</text><text class="fastvpn-overview-r2" x="1122.4" y="20" textLength="12.2" clip-path="url(#fastvpn-overview-line-0)">
+</text><text class="fastvpn-overview-r3" x="0" y="44.4" textLength="85.4" clip-path="url(#fastvpn-overview-line-1)">FastVPN</text><text class="fastvpn-overview-r4" x="85.4" y="44.4" textLength="73.2" clip-path="url(#fastvpn-overview-line-1)">&#160;2.0.0</text><text class="fastvpn-overview-r2" x="158.6" y="44.4" textLength="341.6" clip-path="url(#fastvpn-overview-line-1)">&#160;&#160;OpenVPN&#160;from&#160;your&#160;terminal</text><text class="fastvpn-overview-r2" x="1122.4" y="44.4" textLength="12.2" clip-path="url(#fastvpn-overview-line-1)">
+</text><text class="fastvpn-overview-r2" x="1122.4" y="68.8" textLength="12.2" clip-path="url(#fastvpn-overview-line-2)">
+</text><text class="fastvpn-overview-r3" x="0" y="93.2" textLength="85.4" clip-path="url(#fastvpn-overview-line-3)">Usage&#160;&#160;</text><text class="fastvpn-overview-r2" x="85.4" y="93.2" textLength="475.8" clip-path="url(#fastvpn-overview-line-3)">fastvpn&#160;[options]&#160;&lt;command&gt;&#160;[arguments]</text><text class="fastvpn-overview-r2" x="1122.4" y="93.2" textLength="12.2" clip-path="url(#fastvpn-overview-line-3)">
+</text><text class="fastvpn-overview-r2" x="1122.4" y="117.6" textLength="12.2" clip-path="url(#fastvpn-overview-line-4)">
+</text><text class="fastvpn-overview-r3" x="0" y="142" textLength="122" clip-path="url(#fastvpn-overview-line-5)">Connection</text><text class="fastvpn-overview-r2" x="1122.4" y="142" textLength="12.2" clip-path="url(#fastvpn-overview-line-5)">
+</text><text class="fastvpn-overview-r5" x="0" y="166.4" textLength="146.4" clip-path="url(#fastvpn-overview-line-6)">&#160;&#160;connect&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="166.4" textLength="634.4" clip-path="url(#fastvpn-overview-line-6)">Connect&#160;to&#160;a&#160;country,&#160;city,&#160;or&#160;profile&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="166.4" textLength="12.2" clip-path="url(#fastvpn-overview-line-6)">
+</text><text class="fastvpn-overview-r5" x="0" y="190.8" textLength="146.4" clip-path="url(#fastvpn-overview-line-7)">&#160;&#160;disconnect</text><text class="fastvpn-overview-r2" x="170.8" y="190.8" textLength="634.4" clip-path="url(#fastvpn-overview-line-7)">Stop&#160;the&#160;VPN&#160;(no&#160;sudo&#160;needed)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="190.8" textLength="12.2" clip-path="url(#fastvpn-overview-line-7)">
+</text><text class="fastvpn-overview-r5" x="0" y="215.2" textLength="146.4" clip-path="url(#fastvpn-overview-line-8)">&#160;&#160;reconnect&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="215.2" textLength="634.4" clip-path="url(#fastvpn-overview-line-8)">Connect&#160;to&#160;the&#160;last&#160;server&#160;again&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="215.2" textLength="12.2" clip-path="url(#fastvpn-overview-line-8)">
+</text><text class="fastvpn-overview-r5" x="0" y="239.6" textLength="146.4" clip-path="url(#fastvpn-overview-line-9)">&#160;&#160;status&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="239.6" textLength="634.4" clip-path="url(#fastvpn-overview-line-9)">Show&#160;the&#160;connection,&#160;addresses,&#160;routing,&#160;and&#160;traffic</text><text class="fastvpn-overview-r2" x="1122.4" y="239.6" textLength="12.2" clip-path="url(#fastvpn-overview-line-9)">
+</text><text class="fastvpn-overview-r5" x="0" y="264" textLength="146.4" clip-path="url(#fastvpn-overview-line-10)">&#160;&#160;ip&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="264" textLength="634.4" clip-path="url(#fastvpn-overview-line-10)">Show&#160;the&#160;public&#160;IP&#160;address&#160;that&#160;websites&#160;see&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="264" textLength="12.2" clip-path="url(#fastvpn-overview-line-10)">
+</text><text class="fastvpn-overview-r2" x="1122.4" y="288.4" textLength="12.2" clip-path="url(#fastvpn-overview-line-11)">
+</text><text class="fastvpn-overview-r3" x="0" y="312.8" textLength="85.4" clip-path="url(#fastvpn-overview-line-12)">Servers</text><text class="fastvpn-overview-r2" x="1122.4" y="312.8" textLength="12.2" clip-path="url(#fastvpn-overview-line-12)">
+</text><text class="fastvpn-overview-r5" x="0" y="337.2" textLength="146.4" clip-path="url(#fastvpn-overview-line-13)">&#160;&#160;list&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="337.2" textLength="512.4" clip-path="url(#fastvpn-overview-line-13)">List&#160;and&#160;filter&#160;installed&#160;profiles&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="337.2" textLength="12.2" clip-path="url(#fastvpn-overview-line-13)">
+</text><text class="fastvpn-overview-r5" x="0" y="361.6" textLength="146.4" clip-path="url(#fastvpn-overview-line-14)">&#160;&#160;show&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="361.6" textLength="512.4" clip-path="url(#fastvpn-overview-line-14)">Show&#160;one&#160;profile&#160;and&#160;its&#160;safety&#160;check&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="361.6" textLength="12.2" clip-path="url(#fastvpn-overview-line-14)">
+</text><text class="fastvpn-overview-r5" x="0" y="386" textLength="146.4" clip-path="url(#fastvpn-overview-line-15)">&#160;&#160;ping&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="386" textLength="512.4" clip-path="url(#fastvpn-overview-line-15)">Time&#160;every&#160;matching&#160;location&#160;and&#160;rank&#160;them</text><text class="fastvpn-overview-r2" x="1122.4" y="386" textLength="12.2" clip-path="url(#fastvpn-overview-line-15)">
+</text><text class="fastvpn-overview-r5" x="0" y="410.4" textLength="146.4" clip-path="url(#fastvpn-overview-line-16)">&#160;&#160;fetch&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="410.4" textLength="512.4" clip-path="url(#fastvpn-overview-line-16)">Download&#160;or&#160;update&#160;the&#160;server&#160;lists&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="410.4" textLength="12.2" clip-path="url(#fastvpn-overview-line-16)">
+</text><text class="fastvpn-overview-r5" x="0" y="434.8" textLength="146.4" clip-path="url(#fastvpn-overview-line-17)">&#160;&#160;import&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="434.8" textLength="512.4" clip-path="url(#fastvpn-overview-line-17)">Import&#160;a&#160;.ovpn&#160;file,&#160;folder,&#160;or&#160;zip&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="434.8" textLength="12.2" clip-path="url(#fastvpn-overview-line-17)">
+</text><text class="fastvpn-overview-r2" x="1122.4" y="459.2" textLength="12.2" clip-path="url(#fastvpn-overview-line-18)">
+</text><text class="fastvpn-overview-r3" x="0" y="483.6" textLength="305" clip-path="url(#fastvpn-overview-line-19)">Setup&#160;and&#160;troubleshooting</text><text class="fastvpn-overview-r2" x="1122.4" y="483.6" textLength="12.2" clip-path="url(#fastvpn-overview-line-19)">
+</text><text class="fastvpn-overview-r5" x="0" y="508" textLength="146.4" clip-path="url(#fastvpn-overview-line-20)">&#160;&#160;setup&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="508" textLength="561.2" clip-path="url(#fastvpn-overview-line-20)">First&#160;run:&#160;credentials,&#160;profiles,&#160;and&#160;checks&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="508" textLength="12.2" clip-path="url(#fastvpn-overview-line-20)">
+</text><text class="fastvpn-overview-r5" x="0" y="532.4" textLength="146.4" clip-path="url(#fastvpn-overview-line-21)">&#160;&#160;creds&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="532.4" textLength="561.2" clip-path="url(#fastvpn-overview-line-21)">Show,&#160;set,&#160;or&#160;lock&#160;the&#160;credentials&#160;in&#160;.env&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="532.4" textLength="12.2" clip-path="url(#fastvpn-overview-line-21)">
+</text><text class="fastvpn-overview-r5" x="0" y="556.8" textLength="146.4" clip-path="url(#fastvpn-overview-line-22)">&#160;&#160;doctor&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="556.8" textLength="561.2" clip-path="url(#fastvpn-overview-line-22)">Check&#160;the&#160;installation&#160;and&#160;explain&#160;any&#160;problem</text><text class="fastvpn-overview-r2" x="1122.4" y="556.8" textLength="12.2" clip-path="url(#fastvpn-overview-line-22)">
+</text><text class="fastvpn-overview-r5" x="0" y="581.2" textLength="146.4" clip-path="url(#fastvpn-overview-line-23)">&#160;&#160;logs&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="581.2" textLength="561.2" clip-path="url(#fastvpn-overview-line-23)">Read&#160;or&#160;follow&#160;the&#160;logs&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="581.2" textLength="12.2" clip-path="url(#fastvpn-overview-line-23)">
+</text><text class="fastvpn-overview-r5" x="0" y="605.6" textLength="146.4" clip-path="url(#fastvpn-overview-line-24)">&#160;&#160;report&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="605.6" textLength="561.2" clip-path="url(#fastvpn-overview-line-24)">Write&#160;a&#160;redacted&#160;diagnostic&#160;report&#160;to&#160;share&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="605.6" textLength="12.2" clip-path="url(#fastvpn-overview-line-24)">
+</text><text class="fastvpn-overview-r5" x="0" y="630" textLength="146.4" clip-path="url(#fastvpn-overview-line-25)">&#160;&#160;paths&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="630" textLength="561.2" clip-path="url(#fastvpn-overview-line-25)">Show&#160;every&#160;file&#160;and&#160;folder&#160;in&#160;use&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="630" textLength="12.2" clip-path="url(#fastvpn-overview-line-25)">
+</text><text class="fastvpn-overview-r5" x="0" y="654.4" textLength="146.4" clip-path="url(#fastvpn-overview-line-26)">&#160;&#160;help&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="170.8" y="654.4" textLength="561.2" clip-path="url(#fastvpn-overview-line-26)">Show&#160;help&#160;for&#160;a&#160;command&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r2" x="1122.4" y="654.4" textLength="12.2" clip-path="url(#fastvpn-overview-line-26)">
+</text><text class="fastvpn-overview-r2" x="1122.4" y="678.8" textLength="12.2" clip-path="url(#fastvpn-overview-line-27)">
+</text><text class="fastvpn-overview-r3" x="0" y="703.2" textLength="134.2" clip-path="url(#fastvpn-overview-line-28)">Quick&#160;start</text><text class="fastvpn-overview-r2" x="1122.4" y="703.2" textLength="12.2" clip-path="url(#fastvpn-overview-line-28)">
+</text><text class="fastvpn-overview-r5" x="24.4" y="727.6" textLength="390.4" clip-path="url(#fastvpn-overview-line-29)">fastvpn&#160;setup&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r4" x="414.8" y="727.6" textLength="219.6" clip-path="url(#fastvpn-overview-line-29)">once,&#160;to&#160;get&#160;ready</text><text class="fastvpn-overview-r2" x="1122.4" y="727.6" textLength="12.2" clip-path="url(#fastvpn-overview-line-29)">
+</text><text class="fastvpn-overview-r5" x="24.4" y="752" textLength="390.4" clip-path="url(#fastvpn-overview-line-30)">fastvpn&#160;connect&#160;de&#160;--fastest&#160;&#160;&#160;&#160;</text><text class="fastvpn-overview-r4" x="414.8" y="752" textLength="268.4" clip-path="url(#fastvpn-overview-line-30)">best&#160;server&#160;in&#160;Germany</text><text class="fastvpn-overview-r2" x="1122.4" y="752" textLength="12.2" clip-path="url(#fastvpn-overview-line-30)">
+</text><text class="fastvpn-overview-r5" x="24.4" y="776.4" textLength="390.4" clip-path="url(#fastvpn-overview-line-31)">fastvpn&#160;-t&#160;&#160;|&#160;&#160;-u&#160;&#160;|&#160;&#160;-f&#160;NAME&#160;&#160;&#160;</text><text class="fastvpn-overview-r4" x="414.8" y="776.4" textLength="463.6" clip-path="url(#fastvpn-overview-line-31)">random&#160;TCP,&#160;random&#160;UDP,&#160;or&#160;one&#160;profile</text><text class="fastvpn-overview-r2" x="1122.4" y="776.4" textLength="12.2" clip-path="url(#fastvpn-overview-line-31)">
+</text><text class="fastvpn-overview-r2" x="1122.4" y="800.8" textLength="12.2" clip-path="url(#fastvpn-overview-line-32)">
+</text><text class="fastvpn-overview-r4" x="0" y="825.2" textLength="329.4" clip-path="url(#fastvpn-overview-line-33)">Options&#160;for&#160;every&#160;command:&#160;</text><text class="fastvpn-overview-r2" x="329.4" y="825.2" textLength="244" clip-path="url(#fastvpn-overview-line-33)">fastvpn&#160;help&#160;options</text><text class="fastvpn-overview-r4" x="573.4" y="825.2" textLength="207.4" clip-path="url(#fastvpn-overview-line-33)">&#160;&#160;&#160;Command&#160;help:&#160;</text><text class="fastvpn-overview-r2" x="780.8" y="825.2" textLength="244" clip-path="url(#fastvpn-overview-line-33)">fastvpn&#160;help&#160;connect</text><text class="fastvpn-overview-r2" x="1122.4" y="825.2" textLength="12.2" clip-path="url(#fastvpn-overview-line-33)">
+</text>
+    </g>
+    </g>
+</svg>

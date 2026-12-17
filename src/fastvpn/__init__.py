@@ -4,12 +4,10 @@ from __future__ import annotations
 
 from importlib.metadata import PackageNotFoundError, version
 
-__version__ = "1.0.0"
-
 
 def distribution_version() -> str:
-    """Return the installed version, falling back to the package constant."""
+    """The installed version. ``pyproject.toml`` is the only place that sets it."""
     try:
         return version("fastvpn")
     except PackageNotFoundError:
-        return __version__
+        return "unknown"
